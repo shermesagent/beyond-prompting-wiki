@@ -8,6 +8,8 @@
 
 The concept pages below are the **core vocabulary** of moving beyond prompting. Each one takes a single idea — something you might have felt but couldn't name — and gives it a clear name, a plain-language explanation, and a 5-minute exercise you can try right now.
 
+**November 22 handoff route:** [[The Delegation Agreement]] names access and approval before the first repeatable task; [[The Facilitation Boundary]] keeps group decisions with people; [[The Evidence Ticket]] captures the approved result. [[00-Daily-Digests/2026-11-22|Read the cross-section digest]].
+
 You don't need to read them in order. Jump to whichever title grabs you. But if you want a recommended path:
 
 **October 6 field route:** [[From Author to Editor]] for visible revision choices → [[The Control Surface]] for the difference between first action and final outcome → [[The Review-First Pattern]] for a source check before approval. [[00-Daily-Digests/2026-10-06|Read the Day 2 digest]].

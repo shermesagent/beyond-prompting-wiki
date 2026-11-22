@@ -1,7 +1,7 @@
 ---
 title: The Evidence Ticket
 created: 2026-09-18
-updated: 2026-11-20
+updated: 2026-11-22
 type: practice
 tags: [practice, orchestrator, workflow]
 confidence: high
@@ -29,6 +29,8 @@ sources:
   - raw/articles/pluralistic-agents-public-input-2611.16028.md
   - raw/articles/everydaybench-outcome-checks-2611.25146.md
   - raw/articles/authorization-bounded-lab-agent-2611.25043.md
+  - raw/articles/nist-generative-ai-profile-600-1.md
+  - raw/articles/microsoft-frontier-firm-work-trend-2025.md
 ---
 
 # The Evidence Ticket
@@ -48,6 +50,8 @@ Recent research points to the same practice from several angles: frontier models
 The evidence ticket is the small bridge. It makes the work inspectable before trust becomes a vibe.
 
 ## The Ticket Template
+
+**Sunday check: name the handoff before collecting evidence.** Microsoft's 2025 Work Trend Index describes a progression from AI assistance to agents taking directed tasks inside human-led teams. NIST's voluntary generative-AI profile addresses trustworthy design and use across the lifecycle. Neither source validates this particular ticket. As a practical translation, first write `AI PREPARES / AI MAY READ / HUMAN CHECKS / HUMAN SENDS OR DECIDES` in [[The Delegation Agreement]], then use this ticket to record the evidence and exact approved result. If a tool cannot show what it used, hold the handoff. [Microsoft WorkLab](https://www.microsoft.com/en-us/worklab/work-trend-index/2025-the-year-the-frontier-firm-is-born) · [NIST AI 600-1](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence). Use public or fictional material for rehearsal; do not expose student or personnel data to an unapproved tool. ^[raw/articles/microsoft-frontier-firm-work-trend-2025.md] ^[raw/articles/nist-generative-ai-profile-600-1.md]
 
 Copy this into any recurring AI workflow:
 
@@ -180,7 +184,7 @@ Add `ALLOWED ACTION: inspect / draft / submit` and `WHO CAN STOP IT:` before an 
 
 ## Related Pages
 
-[[Build a Tiny Pipeline]] · [[First Delegation]] · [[The Daily Standup]] · [[The Evidence Interface]] · [[The Review-First Pattern]] · [[Trust Calibration]] · [[The Translation Layer]] · [[The Reversal Condition]]
+[[Build a Tiny Pipeline]] · [[First Delegation]] · [[The Daily Standup]] · [[The Evidence Interface]] · [[The Review-First Pattern]] · [[02-Key-Concepts/Trust Calibration|Trust Calibration]] · [[The Translation Layer]] · [[The Reversal Condition]]
 
 ## Tags
 

@@ -1,13 +1,15 @@
 ---
 title: The Facilitation Boundary
 created: 2026-11-17
-updated: 2026-11-17
+updated: 2026-11-22
 type: concept
 tags: [concept, workflow, orchestrator, research]
 sources:
   - raw/articles/arxiv-2611.19652-llm-group-facilitation.md
   - raw/articles/arxiv-2611.19474-function-level-autonomy.md
   - raw/articles/arxiv-2611.19777-release-and-repair.md
+  - raw/articles/stanford-future-of-work-agents.md
+  - raw/articles/microsoft-frontier-firm-work-trend-2025.md
 confidence: medium
 ---
 
@@ -27,6 +29,7 @@ A separate formal design study illustrates another boundary: **permission to rel
 
 ## How to Spot It in Your Day
 
+- Before automating the recap, ask the people in the room which parts they want AI to organize and which parts they want to handle themselves. Stanford's worker audit reports a preference for higher human agency in many collaborations; it does not test this meeting exercise. Microsoft's 2025 report likewise frames agent work as human-directed, but is a company-authored vision rather than proof of a result here. [Stanford SALT Lab](https://futureofwork.saltlab.stanford.edu/) · [Microsoft WorkLab](https://www.microsoft.com/en-us/worklab/work-trend-index/2025-the-year-the-frontier-firm-is-born). Put their answer into [[The Delegation Agreement]] before deciding the tool's access. ^[raw/articles/stanford-future-of-work-agents.md] ^[raw/articles/microsoft-frontier-firm-work-trend-2025.md]
 - Good boundary: “Summarize the options and note whose viewpoint we have not heard. Do not pick for us.”
 - Poor boundary: “Read these private personnel notes and decide who should get the job.”
 - Missing boundary: “The summary looks finished, so send it,” even though no one has checked what is missing or who will fix it.
@@ -37,7 +40,7 @@ A separate formal design study illustrates another boundary: **permission to rel
 
 ## Related Pages
 
-[[Sequenced Agency]] · [[The Authority Switch]] · [[The Preference Check]] · [[The Evidence Interface]]
+[[Sequenced Agency]] · [[The Authority Switch]] · [[The Preference Check]] · [[The Evidence Interface]] · [[The Delegation Agreement]]
 
 ## Tags
 

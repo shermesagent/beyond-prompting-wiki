@@ -1,0 +1,40 @@
+---
+title: The Delegation Agreement
+created: 2026-11-22
+updated: 2026-11-22
+type: concept
+tags: [concept, workflow, orchestrator]
+confidence: medium
+sources:
+  - raw/articles/stanford-future-of-work-agents.md
+  - raw/articles/nist-generative-ai-profile-600-1.md
+  - raw/articles/microsoft-frontier-firm-work-trend-2025.md
+---
+
+# The Delegation Agreement
+
+## What It Is
+
+A short agreement between the person doing a job and the person setting up AI help: **what the AI may prepare, what it may access, who checks the result, and what remains a human decision**. It can be a note on a page, not a contract or a new software system.
+
+## Why It Matters for Moving Beyond Prompting
+
+An operator can ask for a draft without changing a workflow. An orchestrator has to decide where the draft goes next and who has permission to act. Stanford's worker research reports a preference for substantial human agency in many collaborations; Microsoft's Work Trend Index describes task-directed agents inside human-led teams. Neither proves this specific agreement improves outcomes. The agreement is our practical way to make the handoff visible. [Stanford SALT Lab](https://futureofwork.saltlab.stanford.edu/) · [Microsoft WorkLab](https://www.microsoft.com/en-us/worklab/work-trend-index/2025-the-year-the-frontier-firm-is-born). ^[raw/articles/stanford-future-of-work-agents.md] ^[raw/articles/microsoft-frontier-firm-work-trend-2025.md]
+
+NIST's voluntary generative-AI risk profile provides a broader reason to think about risks throughout design and use. The four questions below are a curator exercise, **not a NIST-endorsed checklist**. [NIST AI 600-1](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence). ^[raw/articles/nist-generative-ai-profile-600-1.md]
+
+## How to Spot It in Your Day
+
+A team asks AI to prepare a meeting recap. Everyone agrees it may use the public agenda, one colleague checks the recap against their notes, and the team lead sends the approved version. No one quietly gives the tool access to private personnel or student files.
+
+## Try This
+
+**Five-minute rehearsal, using only public or fictional material:** Write four lines for one recurring task: `AI PREPARES: ___ / AI MAY READ: ___ / HUMAN CHECKS: ___ / HUMAN DECIDES OR SENDS: ___`. Ask the person who does the work whether that division is actually useful. If they disagree, change the agreement before building the automation. Keep personal or confidential data out of unapproved tools. Put the check and exact approved version in [[The Evidence Ticket]]; use [[The Facilitation Boundary]] when the output shapes a group decision.
+
+## Related Pages
+
+[[The Facilitation Boundary]] · [[The Evidence Ticket]] · [[First Delegation]] · [[The Authority Switch]]
+
+## Tags
+
+#concept #workflow #orchestrator

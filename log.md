@@ -1726,3 +1726,12 @@ Theme: **Delegation is a redistribution of consequences — and reliability fail
 - Day 6 glossary rotation. Accepted three Nov. 18 arXiv preprint abstracts: AI-Induced Social Erosion (2611.25269), AI Deactivation Reduces Loneliness and Increases Social Interaction (2611.25263), and CoMPASS (2611.25109). Captured immutable abstract-based notes in `raw/articles/` and appended three records to `sources/sources.jsonl`. Full papers not independently reviewed.
 - Created `00-Daily-Digests/2026-11-21.md`; updated `06-Glossary/Delegation.md`, `06-Glossary/Human in the Loop.md`, `06-Glossary/Trust Calibration.md`, `06-Glossary/README.md`, and `Home.md`.
 - No new concept page: human connection and responsible role-setting deepen existing glossary entries. Findings distinguish hypothetical intentions, self-reported experimental outcomes and simulated benchmark responses from demonstrated workplace or clinical effects. Exercises use public or fictional material; sensitive student and personnel data stay out of unapproved tools.
+
+## [2026-11-22] update | Day 7 — The handoff before the helper
+- Created `00-Daily-Digests/2026-11-22.md` and `02-Key-Concepts/The Delegation Agreement.md`; updated `02-Key-Concepts/The Facilitation Boundary.md`, `05-Practice/The Evidence Ticket.md`, `02-Key-Concepts/README.md`, and `Home.md`.
+- Accepted three sources: Stanford SALT Lab future-of-work research hub, NIST AI 600-1, Microsoft 2025 Work Trend Index. Captured new source summaries in `raw/articles/` and appended three rich records to `sources/sources.jsonl`. The Stanford homepage is a research hub, not a single peer-reviewed paper; Microsoft's framework is a vendor-authored vision. No claim that the four-line agreement is a tested intervention.
+- Cross-section route: preference before automation → permitted access and review → evidence and release authority. Use public or fictional materials for practice, never unapproved student or personnel data.
+
+## [2026-11-22] lint | Sunday structural check
+- 131 section pages; no section orphans. New page has inbound links. Three new raw-body hashes and JSONL entries verified; edited pages and digest have no unresolved new links.
+- Historical debt: 9 candidate unresolved links in older digests (some [[log]] references are valid root log.md citations and some are aspirational); 203 ambiguous pathless-link instances, largely collided glossary/concept titles; several long pages exceed 200 lines. Did not mass-rewrite unrelated history.
