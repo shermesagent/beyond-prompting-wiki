@@ -1735,3 +1735,9 @@ Theme: **Delegation is a redistribution of consequences — and reliability fail
 ## [2026-11-22] lint | Sunday structural check
 - 131 section pages; no section orphans. New page has inbound links. Three new raw-body hashes and JSONL entries verified; edited pages and digest have no unresolved new links.
 - Historical debt: 9 candidate unresolved links in older digests (some [[log]] references are valid root log.md citations and some are aspirational); 203 ambiguous pathless-link instances, largely collided glossary/concept titles; several long pages exceed 200 lines. Did not mass-rewrite unrelated history.
+
+## [2026-11-23] ingest | Standard-anchored handoffs, continuity, and evaluation limits
+- Accepted three November 20 arXiv preprints (2611.27533, 2611.27746, 2611.26923); abstract-grounded, not proof of district outcomes or a deployment approval.
+- Created `00-Daily-Digests/2026-11-23.md`, `02-Key-Concepts/Standard-Anchored Delegation.md`, and three captures in `raw/articles/` (standard-anchored-delegation-teachers-2611.27533.md, coordination-continuity-human-ai-teams-2611.27746.md, illusion-of-evaluation-agentic-products-2611.26923.md).
+- Updated `01-The-Shift/The Operator Mindset.md`, `01-The-Shift/The Orchestrator Mindset.md`, `01-The-Shift/README.md`, `02-Key-Concepts/README.md`, `Home.md`, and `sources/sources.jsonl`.
+- New page and exercises recommend fictional/public-material checking with an outside standard, named human review and a reset after changed conditions. No student or personnel data is needed for practice.

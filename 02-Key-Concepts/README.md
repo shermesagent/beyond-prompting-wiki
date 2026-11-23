@@ -8,6 +8,8 @@
 
 The concept pages below are the **core vocabulary** of moving beyond prompting. Each one takes a single idea — something you might have felt but couldn't name — and gives it a clear name, a plain-language explanation, and a 5-minute exercise you can try right now.
 
+**November 23 check-and-reset route:** [[Standard-Anchored Delegation]] names the outside standard and human checker; [[The Delegation Agreement]] sets permitted access; [[The Evidence Ticket]] keeps the actual result available for review. [[00-Daily-Digests/2026-11-23|Read the Monday digest]].
+
 **November 22 handoff route:** [[The Delegation Agreement]] names access and approval before the first repeatable task; [[The Facilitation Boundary]] keeps group decisions with people; [[The Evidence Ticket]] captures the approved result. [[00-Daily-Digests/2026-11-22|Read the cross-section digest]].
 
 You don't need to read them in order. Jump to whichever title grabs you. But if you want a recommended path:

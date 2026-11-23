@@ -14,6 +14,8 @@ None of this requires a computer science degree. It requires a different way of 
 - [[The Architect Mindset]] — where the real leverage lives
 - [[Why This Matters]] — the stakes, for your work and for everyone else's
 
+**Monday bridge (November 23):** [[The Operator Mindset]] checks a fictional draft against an outside source; [[The Orchestrator Mindset]] revisits the handoff when the source, role or permissions change. [[Standard-Anchored Delegation]] keeps the standard and human checker together. [[00-Daily-Digests/2026-11-23|Read the three-source digest]].
+
 **Monday bridge (November 16):** [[What Is Beyond Prompting]] adds an allowed-versus-ask-again test before saving an AI rule; [[The Orchestrator Mindset]] compares the request with the saved result and names a human stop point. [[00-Daily-Digests/2026-11-16|Read the three-source digest]].
 
 **Monday bridge (November 9):** [[What Is Beyond Prompting]] starts with a visible goal card; [[Why This Matters]] looks for a reusable, checkable task rather than an AI badge. [[00-Daily-Digests/2026-11-09|Read the three-source digest]].

@@ -2,7 +2,7 @@
 
 > A living guide to the **operator → orchestrator shift**. If you've ever typed a prompt and thought "there has to be more than this" — start here.
 
-_131 pages across 6 sections. Updated daily. Git-backed, human-readable, cross-linked._
+_132 pages across 6 sections. Updated daily. Git-backed, human-readable, cross-linked._
 
 ---
 
@@ -20,6 +20,8 @@ The concepts here are based on real research — papers, case studies, practitio
 ---
 
 ## Start Here (Newcomer Path)
+
+**November 23 Monday bridge:** [[The Operator Mindset]] puts a public source beside an AI draft; [[Standard-Anchored Delegation]] names the check and the person who makes it; [[The Orchestrator Mindset]] reopens the handoff when conditions change. [[00-Daily-Digests/2026-11-23|Read today's digest]]. Practice on fictional or public material only.
 
 **November 22 cross-section route:** [[The Delegation Agreement]] names the handoff; [[The Facilitation Boundary]] checks whose voice the AI is helping; [[The Evidence Ticket]] records what was actually checked before release. [[00-Daily-Digests/2026-11-22|Read Sunday's digest]]. Practice with fictional or public material only.
 
@@ -83,7 +85,7 @@ Plain-language definitions of every key term.
 
 ### 00-Daily-Digests
 Daily curated research digests — what we found, what it means, and how to use it.
-→ [[00-Daily-Digests/2026-11-22|Today's Digest]] · [[00-Daily-Digests/2026-11-21|Previous Digest]]
+→ [[00-Daily-Digests/2026-11-23|Today's Digest]] · [[00-Daily-Digests/2026-11-22|Previous Digest]]
 
 ---
 
@@ -103,6 +105,7 @@ _Last 7 days of activity._
 
 | Date | What Changed |
 |------|-------------|
+| 2026-11-23 | Day 1 shift: three preprints suggest an outside standard, a human checker and a reset when conditions change. [[Standard-Anchored Delegation]] created; [[The Operator Mindset]] and [[The Orchestrator Mindset]] updated. [[00-Daily-Digests/2026-11-23|Read the digest]]. |
 | 2026-11-22 | Day 7 cross-section: three sources inform a four-line handoff agreement; [[The Delegation Agreement]] created and [[The Facilitation Boundary]] and [[The Evidence Ticket]] updated. [[00-Daily-Digests/2026-11-22|Read the digest]]. |
 | 2026-11-21 | Day 6 glossary: three preprint abstracts examine help-seeking, social interaction and simulated chatbot attachment. [[Delegation]], [[Human in the Loop]] and [[06-Glossary/Trust Calibration|Trust Calibration]] gained human-connection checks. [[00-Daily-Digests/2026-11-21|Read the digest]]. |
 | 2026-11-20 | Day 5 practice: three preprint abstracts inform a finish-line check, reusable review criterion and explicit approval boundary. [[The Evidence Ticket]] and [[The Reliance Audit]] updated. [[00-Daily-Digests/2026-11-20|Read the digest]]. |

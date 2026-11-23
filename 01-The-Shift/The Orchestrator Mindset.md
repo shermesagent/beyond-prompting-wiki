@@ -275,6 +275,12 @@ A [participatory study of AI rule-making](https://arxiv.org/abs/2611.18439) also
 
 **Try in five minutes:** On a fictional pizza order, deliberately omit one item from a practice ticket. Can the reviewer catch the mismatch using only the request and the ticket? If not, improve the comparison before increasing autonomy. Never submit the practice order.
 
+## Keep the Handoff Valid When Conditions Change (November 2026)
+
+A [qualitative framework for long-running human–AI work](https://arxiv.org/abs/2611.27746) observes that saved plans and roles can remain visible even after their meaning changes. A separate [product-evaluation preprint](https://arxiv.org/abs/2611.26923) warns that a test of one setup does not establish safety when tools, permissions, data access or conditions differ. Neither paper tests this wiki's checklist. A practical handoff therefore keeps four things together: **source standard, allowed task, named checker, and change trigger**. See [[Standard-Anchored Delegation]] and [[The Evidence Ticket]].
+
+**Try in five minutes:** For a fictional public event notice, write `SOURCE / MAY DRAFT / WHO CHECKS / RECHECK WHEN`. Change the event date or the AI's access; stop and update the handoff before trusting the old test. Never infer approval for student or personnel data from a public-data rehearsal.
+
 ## Try This
 
 Take the mechanical sequences you circled in [[The Operator Mindset]] exercise. Pick the simplest one and write it as a single instruction that starts with a goal, not a step. For example, instead of "First do X, then do Y, then do Z," write: "Produce Z. You have access to X and Y. Figure out the order." Run it. Compare the result to your manual process. Where did the AI make different choices than you would have? Were they wrong, or just different?

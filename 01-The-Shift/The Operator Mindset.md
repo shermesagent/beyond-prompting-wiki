@@ -193,6 +193,12 @@ AI search is useful for exploring a broad question, but a tidy answer is not pro
 
 **Try it on public material:** ask AI to find a low-stakes source and quote one sentence. Open the original page yourself. Is that sentence there, and does its context support the answer? If not, keep the task in search-and-check mode rather than forwarding the polished summary. This is the first handoff skill in [[The Orchestrator Mindset]] and [[The Evidence Interface]].
 
+## Put a Standard Beside the Draft (November 2026)
+
+In [interviews with teachers in Punjab, Pakistan](https://arxiv.org/abs/2611.27533), teachers often accepted AI help on lesson plans but kept learning objectives in human hands; those open to AI marking wanted a rubric or criteria. The study is qualitative and local, **not** evidence that AI grading is effective or appropriate in your school. Its useful operator move is to check a draft against something outside the AI: an approved public calendar for an event notice, or adopted materials and applicable TEKS for instructional work. A standard still needs a person with time and expertise to apply it. See [[Standard-Anchored Delegation]] and [[The Delegation Agreement]].
+
+**Try in five minutes:** With fictional event details, put the draft and public calendar side by side; circle every detail you cannot verify. Do not publish the rehearsal or upload student or personnel data to an unapproved tool. If the job has no inspectable standard, keep the decision with a person.
+
 ## Try This
 
 Pick one task you do with AI at least twice a week. Write down every step you take — every prompt, every edit, every check. Now ask: which of those steps are truly judgment calls, and which are mechanical sequences you could teach someone else? The mechanical ones are your first candidates for delegation. Circle them.
