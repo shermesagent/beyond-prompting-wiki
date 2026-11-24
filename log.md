@@ -1741,3 +1741,9 @@ Theme: **Delegation is a redistribution of consequences — and reliability fail
 - Created `00-Daily-Digests/2026-11-23.md`, `02-Key-Concepts/Standard-Anchored Delegation.md`, and three captures in `raw/articles/` (standard-anchored-delegation-teachers-2611.27533.md, coordination-continuity-human-ai-teams-2611.27746.md, illusion-of-evaluation-agentic-products-2611.26923.md).
 - Updated `01-The-Shift/The Operator Mindset.md`, `01-The-Shift/The Orchestrator Mindset.md`, `01-The-Shift/README.md`, `02-Key-Concepts/README.md`, `Home.md`, and `sources/sources.jsonl`.
 - New page and exercises recommend fictional/public-material checking with an outside standard, named human review and a reset after changed conditions. No student or personnel data is needed for practice.
+
+## [2026-11-24] ingest | Verification debt and bounded help
+- Accepted three arXiv preprints (2611.28006, 2611.28009, 2611.29434); abstract-grounded, not a claim of district impact.
+- Created `00-Daily-Digests/2026-11-24.md`, `02-Key-Concepts/Verification Debt.md`, and three source captures in `raw/articles/` (human-resilience-unreliable-ai-2611.28006.md, proactive-scouting-team-meetings-2611.28009.md, managing-verification-debt-2611.29434.md).
+- Updated `02-Key-Concepts/Task Decomposition.md`, `02-Key-Concepts/Delegation Thinking.md`, `02-Key-Concepts/README.md`, `Home.md`, and `sources/sources.jsonl`.
+- Safety: practice only on fictional or public materials; open claims cannot silently feed downstream decisions.

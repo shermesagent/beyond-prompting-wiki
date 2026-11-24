@@ -1,5 +1,9 @@
 # Task Decomposition
 
+## Before One Step Feeds the Next (November 24, 2026)
+
+When an AI-produced subtask feeds another subtask, carry the checks forward too. In a fictional event-notice workflow, mark each key detail VERIFIED against the public calendar, OPEN for human review, or REMOVE. Do not ask a second helper to reuse an OPEN detail: that is [[Verification Debt]], not a finished handoff. A research commentary [on verification debt](https://arxiv.org/abs/2611.29434) proposes tracking unverified claims; this example is an exercise, not a measured productivity result. See [[The Evidence Ticket]] for recording what was actually checked.
+
 ## What It Is
 
 Task decomposition is the skill of taking a big, fuzzy goal — "write a report," "plan the training," "analyze the data" — and breaking it into clear, self-contained subtasks that an AI agent can execute one at a time. Instead of typing a 300-word prompt hoping the AI magically produces something good, you give it one well-defined step, check the output, and hand it the next step. It's the difference between dumping a pile of laundry on a friend's floor and handing them one folded shirt at a time.

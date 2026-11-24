@@ -21,6 +21,8 @@ The concepts here are based on real research — papers, case studies, practitio
 
 ## Start Here (Newcomer Path)
 
+**November 24 Tuesday concept route:** [[Verification Debt]] names the checks still owed; [[Task Decomposition]] stops an open claim from traveling to the next step; [[Delegation Thinking]] gives a meeting helper a bounded public-source job. [[00-Daily-Digests/2026-11-24|Read today's digest]]. Practice on fictional or public material only.
+
 **November 23 Monday bridge:** [[The Operator Mindset]] puts a public source beside an AI draft; [[Standard-Anchored Delegation]] names the check and the person who makes it; [[The Orchestrator Mindset]] reopens the handoff when conditions change. [[00-Daily-Digests/2026-11-23|Read today's digest]]. Practice on fictional or public material only.
 
 **November 22 cross-section route:** [[The Delegation Agreement]] names the handoff; [[The Facilitation Boundary]] checks whose voice the AI is helping; [[The Evidence Ticket]] records what was actually checked before release. [[00-Daily-Digests/2026-11-22|Read Sunday's digest]]. Practice with fictional or public material only.
@@ -58,6 +60,7 @@ The core idea. What it means, why it matters, and the three mindsets along the p
 
 ### [[02-Key-Concepts/README|02 — Key Concepts]]
 Approachable distillations of research into learning concepts you can use today.
+→ [[Verification Debt]] — keep an open claim from becoming a hidden decision.
 → [[Task Decomposition]] · [[Delegation Thinking]] · [[Cognitive Surrender]] · [[02-Key-Concepts/Trust Calibration|Trust Calibration]] · [[Friction by Design]] · [[The Augmentation Trap]] · [[Co-Construction Blindness]] · [[From Author to Editor]] · [[The Coaching Stance]] · [[The Placement Rule]] · [[The Four Decision Labels]] · [[Memory as Infrastructure]] · [[The Review-First Pattern]] · [[The Sequencing Principle]] · [[Doom Researching]] · [[Reverse-Centaur]] · [[The Collapse Pattern]] · [[Cognitive Load]] · [[The Illusion of Mastery]] · [[The Scaffold Match]] · [[The Jagged Frontier]] · [[Abstention]] · [[Authorship Calibration]] · [[Autonomy]] · [[The Preservation Principle]] · [[The Absorption Pattern]] · [[The Overassistance Pattern]] · [[02-Key-Concepts/Delegation Regret|Delegation Regret]] · [[Instruction Bleed]] · [[02-Key-Concepts/The Blank Box Problem|The Blank Box Problem]] · [[AI Context Anxiety]] · [[Lexical Oscillation]] · [[02-Key-Concepts/Capacity Dissolution|Capacity Dissolution]] · [[02-Key-Concepts/Cognitive Fixed Cost|Cognitive Fixed Cost]] · [[02-Key-Concepts/Failure-Path Preservation|Failure-Path Preservation]] · [[Distributed Mastery]] · [[02-Key-Concepts/Accountability Asymmetry|Accountability Asymmetry]] · [[02-Key-Concepts/Cognitive Capability Gaps|Cognitive Capability Gaps]] · [[02-Key-Concepts/Intent Scaffolding|Intent Scaffolding]] · [[02-Key-Concepts/The Vibe Compiler|The Vibe Compiler]] · [[02-Key-Concepts/Repair Literacy|Repair Literacy]] · [[02-Key-Concepts/Silent Updates|Silent Updates]] · [[02-Key-Concepts/The Enactment Gap|The Enactment Gap]] · [[02-Key-Concepts/Distributed Counsel|Distributed Counsel]] · [[02-Key-Concepts/The Tool-to-Entity Threshold|The Tool-to-Entity Threshold]] · [[02-Key-Concepts/The Authority Switch|The Authority Switch]] · [[02-Key-Concepts/Scaffold, Don't Substitute|Scaffold, Don't Substitute]] · [[02-Key-Concepts/Procedural Collapse|Procedural Collapse]] · [[02-Key-Concepts/The Practice Style|The Practice Style]] · [[02-Key-Concepts/The Provenance Principle|The Provenance Principle]] · [[02-Key-Concepts/Delegated Exposure|Delegated Exposure]] · [[02-Key-Concepts/The Confidence Gap|The Confidence Gap]] · [[02-Key-Concepts/The Warm Expert|The Warm Expert]] · [[02-Key-Concepts/Run-to-Run Variance|Run-to-Run Variance]] · [[02-Key-Concepts/The SCAN Test|The SCAN Test]] · [[02-Key-Concepts/The Rule Capture Problem|The Rule Capture Problem]] · [[02-Key-Concepts/The Failure Review|The Failure Review]] · [[02-Key-Concepts/The Echo Check|The Echo Check]] · [[02-Key-Concepts/The Disclosure Clock|The Disclosure Clock]] · [[02-Key-Concepts/Accountable Translation|Accountable Translation]] · [[02-Key-Concepts/Interpretive Appearance|Interpretive Appearance]] · [[The Evidence Interface]] · [[The Workflow Lens]] · [[Sequenced Agency]] · [[The Task Scaffold]] · [[The Translation Layer]] · [[The Control Surface]] · [[Metacognitive Demand]] · [[The Meaning Check]]
 
 → [[The Preference Check]] — confirm a person's choice before saving a new AI default.
@@ -85,7 +88,7 @@ Plain-language definitions of every key term.
 
 ### 00-Daily-Digests
 Daily curated research digests — what we found, what it means, and how to use it.
-→ [[00-Daily-Digests/2026-11-23|Today's Digest]] · [[00-Daily-Digests/2026-11-22|Previous Digest]]
+→ [[00-Daily-Digests/2026-11-24|Today's Digest]] · [[00-Daily-Digests/2026-11-23|Previous Digest]]
 
 ---
 
@@ -105,6 +108,7 @@ _Last 7 days of activity._
 
 | Date | What Changed |
 |------|-------------|
+| 2026-11-24 | Day 2 concepts: three preprints suggest tracking open claims, testing recovery from unreliable help, and bounding a meeting scout's job. [[Verification Debt]] created; [[Task Decomposition]] and [[Delegation Thinking]] updated. [[00-Daily-Digests/2026-11-24|Read the digest]]. |
 | 2026-11-23 | Day 1 shift: three preprints suggest an outside standard, a human checker and a reset when conditions change. [[Standard-Anchored Delegation]] created; [[The Operator Mindset]] and [[The Orchestrator Mindset]] updated. [[00-Daily-Digests/2026-11-23|Read the digest]]. |
 | 2026-11-22 | Day 7 cross-section: three sources inform a four-line handoff agreement; [[The Delegation Agreement]] created and [[The Facilitation Boundary]] and [[The Evidence Ticket]] updated. [[00-Daily-Digests/2026-11-22|Read the digest]]. |
 | 2026-11-21 | Day 6 glossary: three preprint abstracts examine help-seeking, social interaction and simulated chatbot attachment. [[Delegation]], [[Human in the Loop]] and [[06-Glossary/Trust Calibration|Trust Calibration]] gained human-connection checks. [[00-Daily-Digests/2026-11-21|Read the digest]]. |

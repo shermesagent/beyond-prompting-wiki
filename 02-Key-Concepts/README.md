@@ -1,5 +1,7 @@
 # 02 — Key Concepts
 
+**November 24 concept route:** [[Verification Debt]] labels an unchecked claim before it travels; [[Task Decomposition]] holds the next handoff; [[Delegation Thinking]] limits a meeting scout to finding public information. [[00-Daily-Digests/2026-11-24|Read the digest]].
+
 > The operator→orchestrator shift isn't one big leap. It's a handful of mental models you can learn one at a time. This section breaks them down.
 
 ---

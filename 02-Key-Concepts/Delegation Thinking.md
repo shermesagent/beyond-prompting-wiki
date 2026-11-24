@@ -1,5 +1,9 @@
 # Delegation Thinking
 
+## Delegate Finding, Not Deciding (November 24, 2026)
+
+In a fictional planning meeting, give a helper a bounded job: find a missing *public* source, supply its link, then wait. A person checks the link and the group makes its own decision. In [sports-forecasting trials](https://arxiv.org/abs/2611.28009), a proactive scouting agent improved one prediction measure but not another; that is a reason to test a narrow role, not proof it will improve school meetings. Add a deliberately flawed suggestion to your safe practice run and see whether the human reviewer catches and repairs it: [research on unreliable AI help](https://arxiv.org/abs/2611.28006) suggests recovery needs testing, not just self-confidence. Record outstanding checks as [[Verification Debt]] and use [[Task Decomposition]] to keep the handoff small. Never feed private student or personnel records to an unapproved tool.
+
 ## What It Is
 
 Delegation thinking is the mental habit of asking "what can I hand off?" instead of "what do I type?" It's the shift from treating AI as a _tool you operate_ to treating it as a _teammate you direct_. When you reach for ChatGPT, delegation thinking means you pause first and ask: what's the outcome I want, and what's the smallest piece I can hand over with clear instructions?
