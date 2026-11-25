@@ -1,5 +1,11 @@
 # Small Business Automation
 
+## Try a small pilot before promising automation (November 25 research lens)
+
+The bakery below is invented. For a real small team, start with one public-facing FAQ or a practice survey, not live orders or customer data. A university team tested a policy-answer assistant on 43 questions, including privacy and out-of-scope requests; they reported that AI scoring only partly matched human judgment ([Farinas and colleagues](https://arxiv.org/abs/2611.32266)). That supports testing answers with people; it does **not** establish that a bakery chatbot is safe or effective.
+
+Try five fictional customer questions, including one with no answer in your published policy. Record the draft answer, the exact policy line it uses, whether it should decline, and the person who approves it. Keep sending and ordering turned **off**. See [[The Pilot Boundary]] and [[The Review-First Pattern]]. A separate prospective survey study suggests simulated responses may help choose what to ask next, not tell you what customers actually believe ([Bafna and colleagues](https://arxiv.org/abs/2611.31532)). Ask real customers before changing a service.
+
 > **Illustrative composite, not verified business results.** Rise & Rye, its owners, dialogue, savings and financial figures are invented examples. Do not cite the story's numbers as observed outcomes; use the separately cited research sections for evidence.
 
 ## What It Is

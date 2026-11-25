@@ -1,4 +1,6 @@
 # 02 — Key Concepts
+**November 25 real-world route:** [[The Pilot Boundary]] separates a useful trial from a real decision; apply it to [[The School District Shift]] and [[Small Business Automation]]. [[00-Daily-Digests/2026-11-25|Read the digest]].
+
 
 **November 24 concept route:** [[Verification Debt]] labels an unchecked claim before it travels; [[Task Decomposition]] holds the next handoff; [[Delegation Thinking]] limits a meeting scout to finding public information. [[00-Daily-Digests/2026-11-24|Read the digest]].
 

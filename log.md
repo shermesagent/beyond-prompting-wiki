@@ -1747,3 +1747,8 @@ Theme: **Delegation is a redistribution of consequences — and reliability fail
 - Created `00-Daily-Digests/2026-11-24.md`, `02-Key-Concepts/Verification Debt.md`, and three source captures in `raw/articles/` (human-resilience-unreliable-ai-2611.28006.md, proactive-scouting-team-meetings-2611.28009.md, managing-verification-debt-2611.29434.md).
 - Updated `02-Key-Concepts/Task Decomposition.md`, `02-Key-Concepts/Delegation Thinking.md`, `02-Key-Concepts/README.md`, `Home.md`, and `sources/sources.jsonl`.
 - Safety: practice only on fictional or public materials; open claims cannot silently feed downstream decisions.
+
+## [2026-11-25] ingest | A pilot is not permission
+- Day 3 real-world rotation; accepted three arXiv papers (2611.32266, 2611.31532, 2611.31693) and added body-hashed notes in `raw/articles/` plus three append-only JSONL records. Full papers were not independently audited.
+- Created `00-Daily-Digests/2026-11-25.md` and `02-Key-Concepts/The Pilot Boundary.md`; updated `03-Real-World/The School District Shift.md`, `03-Real-World/Small Business Automation.md`, `03-Real-World/README.md`, `02-Key-Concepts/README.md` and `Home.md`.
+- The district and bakery remain explicitly fictional; university policy, survey pretesting and English policy-review studies do not establish real district or business outcomes. Use public/fictional material and human approval before deployment.

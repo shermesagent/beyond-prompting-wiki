@@ -8,6 +8,8 @@ The stories aren't success porn. Some of them include wrong turns, abandoned app
 
 ## Stories In This Section
 
+**November 25 pilot lens:** [[The Pilot Boundary]] distinguishes a test from a real decision. A university policy chatbot, prospective survey pretest and two illustrative evidence-mapping cases suggest three different checks: verify the cited policy, ask actual people, and open the original studies. See [[The School District Shift]] and [[Small Business Automation]]; their opening stories and outcomes remain fictional. [[00-Daily-Digests/2026-11-25|Read the digest]].
+
 - **[[From Prompt to Pipeline]]** — An illustrative content-marketing scenario, with invented before/after numbers; separately cited research on memory, checkable rules, task structure and review-first architecture. New: test repeat use and the review record, not just reported ease.
 - **[[The School District Shift]]** — A fictional district scenario, **not a factual Farmersville ISD deployment**. Its results are invented. Separately sourced education research and today's access-to-practice check make it useful for planning an approved pilot without treating the scenario as evidence.
 - **[[Small Business Automation]]** — An invented bakery scenario (including all claimed savings), paired with separately cited findings on review boundaries and practical checking habits for a small team.

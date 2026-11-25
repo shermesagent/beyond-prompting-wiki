@@ -1,13 +1,21 @@
 ---
 title: The School District Shift
 created: 2026-06-21
-updated: 2026-11-18
+updated: 2026-11-25
 type: story
 tags: [story, orchestrator, workflow]
-sources: [raw/articles/valiassist-feedback-validation-2610.27248.md, raw/articles/math-feedback-exam-performance-2610.27881.md, raw/articles/teacher-cultural-distance-2509.10780-v2.md, raw/articles/peers4u-math-2610.37238.md, raw/articles/engineering-assessment-evidence-2610.36413.md, raw/articles/student-agency-journals-2611.04783.md, raw/articles/organizational-difficulty-benchmark-2611.03494.md, raw/articles/perspicacious-instructional-design-2611.13549.md, raw/articles/trust-verify-audit-attribute-2611.13042.md, raw/articles/ai-as-anchor-stakeholder-sequencing-2611.22740.md, raw/articles/ai4osn-researcher-control-2611.22006.md]
+sources: [raw/articles/valiassist-feedback-validation-2610.27248.md, raw/articles/math-feedback-exam-performance-2610.27881.md, raw/articles/teacher-cultural-distance-2509.10780-v2.md, raw/articles/peers4u-math-2610.37238.md, raw/articles/engineering-assessment-evidence-2610.36413.md, raw/articles/student-agency-journals-2611.04783.md, raw/articles/organizational-difficulty-benchmark-2611.03494.md, raw/articles/perspicacious-instructional-design-2611.13549.md, raw/articles/trust-verify-audit-attribute-2611.13042.md, raw/articles/ai-as-anchor-stakeholder-sequencing-2611.22740.md, raw/articles/ai4osn-researcher-control-2611.22006.md, raw/articles/jamn-bot-policy-assistant-2611.32266.md, raw/articles/simulated-survey-pretest-2611.31532.md, raw/articles/rapid-exploratory-maps-2611.31693.md]
 confidence: medium
 ---
 # The School District Shift
+
+## A policy-answer pilot is not a policy decision (November 25 research lens)
+
+In a **university** exam-deferral app, researchers built a policy-grounded question-answering assistant and tested it with 43 questions, including privacy and out-of-scope prompts. Its human raters did not always align closely with AI-based scoring. This is a feasibility and evaluation study, **not evidence that a Texas district deployed or approved a similar service**. [Farinas and colleagues, arXiv:2611.32266](https://arxiv.org/abs/2611.32266).
+
+For a school team, the transferable practice is a *bounded pilot*: use public policy text and fictional questions; include a missing-policy question and a request outside the assistant's job. Require an exact policy citation, an honest “I can't confirm that,” and a route to a named staff member. A human checks each answer against the current approved policy before anyone relies on it. No student, accommodation, or personnel records in an unapproved service. See [[The Pilot Boundary]] and [[The Evidence Ticket]].
+
+Two other studies sharpen the boundary: AI-generated survey responses helped researchers **prioritize** 22 candidate questions, but were not replacements for real people ([Bafna and colleagues](https://arxiv.org/abs/2611.31532)); rapid AI-assisted evidence maps were used in **two illustrative English policy-review cases** to start a conversation, not to settle the evidence ([Hollands and colleagues](https://arxiv.org/abs/2611.31693)). If a district uses AI to propose survey questions or map literature, speak to actual educators and review the original studies before making a decision. Neither study tested this fictional district.
 
 > **Illustrative scenario, not a Farmersville ISD case study.** The named district, rollout, quotations, outcomes and figures in the opening story are fictional and must not be cited as district results. The research sections below cite separate published sources. Do not enter student, accommodation, or personnel records into an unapproved AI tool.
 
