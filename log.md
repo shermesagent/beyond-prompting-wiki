@@ -1752,3 +1752,8 @@ Theme: **Delegation is a redistribution of consequences — and reliability fail
 - Day 3 real-world rotation; accepted three arXiv papers (2611.32266, 2611.31532, 2611.31693) and added body-hashed notes in `raw/articles/` plus three append-only JSONL records. Full papers were not independently audited.
 - Created `00-Daily-Digests/2026-11-25.md` and `02-Key-Concepts/The Pilot Boundary.md`; updated `03-Real-World/The School District Shift.md`, `03-Real-World/Small Business Automation.md`, `03-Real-World/README.md`, `02-Key-Concepts/README.md` and `Home.md`.
 - The district and bakery remain explicitly fictional; university policy, survey pretesting and English policy-review studies do not establish real district or business outcomes. Use public/fictional material and human approval before deployment.
+
+## [2026-11-26] ingest | Keep the Handback in the Handoff
+- Added three source captures: `raw/articles/supporting-without-taking-over-2611.34673.md`, `raw/articles/fable-52-jagged-agi-mollick-2026-11-09.md`, `raw/articles/wired-muse-regulator-testing-2026-11-26.md`; registered all three in `sources/sources.jsonl`.
+- Created `00-Daily-Digests/2026-11-26.md`; updated `04-Barriers-and-Bridges/Trust Calibration.md`, `04-Barriers-and-Bridges/Fear of Losing Control.md`, `04-Barriers-and-Bridges/README.md`, and `Home.md`.
+- Thursday focus: barriers and bridges. No new concept page: question-first assistance, demo-transfer limits and pre-action approval fit existing pages. Research is context-specific; try only fictional or non-sensitive materials in unapproved tools.

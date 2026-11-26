@@ -193,6 +193,12 @@ More detail on a dashboard is not automatically more control. In a new prototype
 
 **The bridge:** for a *non-sensitive* planning example, point to the uncertainty display and ask a colleague: “What does this number mean, and what would you do if it changed?” If you get different answers, write the meaning in ordinary words next to the number before allowing action. In real staffing or school schedules, use approved systems and an accountable human decision-maker. [[The Observability Gap]] explains why showing a signal is not the same as making it usable; [[Trust Calibration]] helps set the review level.
 
+## The Control Test Before an Agent Acts (November 26)
+
+Control is not only about being able to watch an agent work; it is about being able to **pause a real-world action**. [WIRED reports](https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/) that a UK financial regulator wanted to jointly test a personal agent's consumer interactions, including payments, and that the company declined the proposed test. The company says it has engaged with regulators. That reporting does not prove harm or wrongdoing; it shows why an action boundary deserves a test *before* rollout. ^[raw/articles/wired-muse-regulator-testing-2026-11-26.md]
+
+**Five-minute rehearsal:** on a fictional purchase with no connected accounts, write three lines: (1) the agent may research options but may not pay; (2) a named person sees the exact item, price and recipient before approval; (3) a stop or reversal route exists if a detail changes. If you cannot fill in a line, keep the workflow draft-only. [[Trust Calibration]] covers the evidence check; [[The Pilot Boundary]] keeps rehearsal separate from real permission.
+
 ## Related Pages
 
 [[The Just Ask ChatGPT Trap]] · [[Trust Calibration]] · [[Prompt as Safety Blanket]] · [[Delegation Thinking]] · [[Task Decomposition]] · [[Psychological Debt]] · [[Silent Updates]] · [[No One to Blame]] · [[The Authority Switch]] · [[The Validator Trap]] · [[Procedural Standing]] · [[The Absent Person Test]]

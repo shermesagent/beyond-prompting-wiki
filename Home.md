@@ -20,6 +20,8 @@ The concepts here are based on real research — papers, case studies, practitio
 ---
 
 ## Start Here (Newcomer Path)
+**November 26 Thursday barriers route:** [[04-Barriers-and-Bridges/Trust Calibration|Trust Calibration]] checks whether AI help leaves you with your own judgment; [[Fear of Losing Control]] checks whether an agent's real-world action can be stopped. [[00-Daily-Digests/2026-11-26|Read today's digest]]. Practice only with harmless drafts and fictional purchases; no live accounts or sensitive records.
+
 **November 25 Wednesday real-world route:** [[The Pilot Boundary]] keeps a small test from becoming an unexamined decision; [[The School District Shift]] and [[Small Business Automation]] apply the check to fictional scenarios alongside separately cited research. [[00-Daily-Digests/2026-11-25|Read today's digest]]. Use only public or fictional materials in an unapproved tool.
 
 
