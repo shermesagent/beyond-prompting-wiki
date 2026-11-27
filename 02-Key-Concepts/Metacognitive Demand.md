@@ -1,7 +1,7 @@
 ---
 title: Metacognitive Demand
 created: 2026-09-22
-updated: 2026-09-22
+updated: 2026-11-27
 type: concept
 tags: [concept, mindset, orchestrator]
 sources:
@@ -10,10 +10,15 @@ sources:
   - raw/articles/disability-disclosure-travels-memory-2609.22720.md
   - raw/articles/law-of-stop-agentic-ai-2609.22882.md
   - raw/articles/anticipatory-human-oversight-agentic-ai-2609.24242.md
+  - raw/articles/agency-preserving-ai-paradox-2611.31573.md
 confidence: medium
 ---
 
 # Metacognitive Demand
+
+## A Small Choice That Keeps Learning Yours
+
+Before asking AI to improve your work, write your own next move in one sentence. Then ask the AI for *one question* that might change that move, rather than a finished rewrite. Decide what to keep. In a small student co-design workshop, researchers found tensions between help and reflection, timely intervention and self-direction, visibility and distraction, and adaptation and user control. Those tensions are design prompts, not evidence that this exercise improves learning. [Source](https://arxiv.org/abs/2611.31573). Put the decision in [[The Evidence Ticket]] and revisit it in [[The Daily Standup]].
 
 ## What It Is
 

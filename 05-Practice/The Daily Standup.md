@@ -1,7 +1,7 @@
 ---
 title: The Daily Standup
 created: 2026-06-27
-updated: 2026-10-30
+updated: 2026-11-27
 type: practice
 tags: [practice, orchestrator, workflow, mindset]
 confidence: high
@@ -29,9 +29,14 @@ sources:
   - raw/articles/proof-learning-offloading-2610.31481.md
   - raw/articles/group-deliberation-reflection-2610.37862.md
   - raw/articles/critical-thinking-coordination-2610.38910.md
+  - raw/articles/calm-agent-intermittent-attention-2611.32009.md
 ---
 
 # The Daily Standup
+
+## Try It: A Standup for Work That Runs While You're Away
+
+Before handing off a small, low-risk task, write three short lines: **Delegate** — the outcome, deadline, and what the AI may *not* do; **Adjust** — what you can change midstream if the first result misses the mark; **Check** — what evidence you will inspect on return. When you return, ask for a one-screen status: done, blocked, changed since last check, and the next decision that needs you. Do not let an agent send, publish, or change student information without an explicit approval step. This adapts the *Calm Agent* researchers' proposed Delegate–Adjust–Check interaction pattern; their abstract describes a prototype and design direction, not proven time savings. [Source](https://arxiv.org/abs/2611.32009). See [[The Evidence Ticket]] for the check itself and [[Metacognitive Demand]] for the decisions you keep.
 
 ## What You'll Do
 

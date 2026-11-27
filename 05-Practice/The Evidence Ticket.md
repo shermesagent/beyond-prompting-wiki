@@ -1,7 +1,7 @@
 ---
 title: The Evidence Ticket
 created: 2026-09-18
-updated: 2026-11-22
+updated: 2026-11-27
 type: practice
 tags: [practice, orchestrator, workflow]
 confidence: high
@@ -31,9 +31,14 @@ sources:
   - raw/articles/authorization-bounded-lab-agent-2611.25043.md
   - raw/articles/nist-generative-ai-profile-600-1.md
   - raw/articles/microsoft-frontier-firm-work-trend-2025.md
+  - raw/articles/socratic-pause-scientific-judgement-2611.34222.md
 ---
 
 # The Evidence Ticket
+
+## Try It: Pause Before a Consequential Decision
+
+Use the ticket at the moment an AI recommendation could become a real decision: **Pin down** the exact claim; **Ask** what could make it wrong; **Uncover** assumptions and a plausible alternative; **Scrutinise** the underlying evidence (not just the AI's explanation); then **Exercise** your judgment: accept, revise, reject, or defer, and record why. This is an adaptation of the proposed PAUSE protocol for scientific work, not a validated protocol for schools. For a student-related decision, keep identifiable student data out of unapproved tools and follow district review rules. [Source](https://arxiv.org/abs/2611.34222). Pair with [[The Daily Standup]] to decide when to interrupt the workflow and [[Metacognitive Demand]] to keep the decision with the person.
 
 ## What You'll Do
 

@@ -1757,3 +1757,9 @@ Theme: **Delegation is a redistribution of consequences — and reliability fail
 - Added three source captures: `raw/articles/supporting-without-taking-over-2611.34673.md`, `raw/articles/fable-52-jagged-agi-mollick-2026-11-09.md`, `raw/articles/wired-muse-regulator-testing-2026-11-26.md`; registered all three in `sources/sources.jsonl`.
 - Created `00-Daily-Digests/2026-11-26.md`; updated `04-Barriers-and-Bridges/Trust Calibration.md`, `04-Barriers-and-Bridges/Fear of Losing Control.md`, `04-Barriers-and-Bridges/README.md`, and `Home.md`.
 - Thursday focus: barriers and bridges. No new concept page: question-first assistance, demo-transfer limits and pre-action approval fit existing pages. Research is context-specific; try only fictional or non-sensitive materials in unapproved tools.
+
+## [2026-11-27] ingest | Intermittent attention, learner agency, and decision gates
+- Added three arXiv abstract-page captures and three records to `sources/sources.jsonl`: Calm Agent (2611.32009), agency-preserving AI (2611.31573), Socratic PAUSE (2611.34222).
+- Created `00-Daily-Digests/2026-11-27.md` (practice rotation).
+- Updated `05-Practice/The Daily Standup.md`, `05-Practice/The Evidence Ticket.md`, `02-Key-Concepts/Metacognitive Demand.md`, and `Home.md` with bounded exercises, source caveats, and the reader route.
+- No new concept page: the research deepens existing practice and metacognitive-demand pages. None of the three preprints establishes a general workplace productivity or classroom learning effect.
