@@ -1763,3 +1763,9 @@ Theme: **Delegation is a redistribution of consequences — and reliability fail
 - Created `00-Daily-Digests/2026-11-27.md` (practice rotation).
 - Updated `05-Practice/The Daily Standup.md`, `05-Practice/The Evidence Ticket.md`, `02-Key-Concepts/Metacognitive Demand.md`, and `Home.md` with bounded exercises, source caveats, and the reader route.
 - No new concept page: the research deepens existing practice and metacognitive-demand pages. None of the three preprints establishes a general workplace productivity or classroom learning effect.
+
+## [2026-11-28] ingest | Check the job and its assumptions
+- Saturday glossary rotation: accepted three publications in two distinct evidence streams (Zvi's practitioner commentary; SciResearch-Eval preprint plus Import AI's commentary on that same study).
+- Added `raw/articles/zvi-astra-intent-gap-2026-11-27.md`, `raw/articles/sciresearch-eval-uncertainty-2611.21541.md`, `raw/articles/import-ai-482-uncertainty-2026-11-23.md`, and three records in `sources/sources.jsonl`.
+- Created `00-Daily-Digests/2026-11-28.md`; updated `06-Glossary/Oversight.md`, `06-Glossary/Trust Calibration.md`, `06-Glossary/README.md`, and `Home.md`.
+- No new concept page: scope checking and missing-input checking extend existing terms. The benchmark is simulated and the commentary does not establish a classroom or workplace outcome. Practice on public drafts only; keep sensitive records out of unapproved tools.

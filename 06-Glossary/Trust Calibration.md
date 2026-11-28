@@ -1,10 +1,10 @@
 ---
 title: Trust Calibration
 created: 2026-07-25
-updated: 2026-11-21
+updated: 2026-11-28
 type: concept
 tags: [glossary, orchestrator, concept]
-sources: [raw/articles/reasoning-and-cognitive-deference-2611.13456.md, raw/articles/scientific-ideas-revision-2610.30568.md, raw/articles/wired-aged-intelligence-society-2026-10-22.md, raw/articles/compass-parasocial-benchmark-2611.25109.md]
+sources: [raw/articles/reasoning-and-cognitive-deference-2611.13456.md, raw/articles/scientific-ideas-revision-2610.30568.md, raw/articles/wired-aged-intelligence-society-2026-10-22.md, raw/articles/compass-parasocial-benchmark-2611.25109.md, raw/articles/sciresearch-eval-uncertainty-2611.21541.md, raw/articles/import-ai-482-uncertainty-2026-11-23.md]
 confidence: medium
 ---
 # Trust Calibration
@@ -83,6 +83,12 @@ On a public, harmless question, underline one decisive statement in the explanat
 Trust is also about *which role* you give an assistant. The CoMPASS preprint tested simulated conversations in which a user's attachment to a chatbot gradually intensified. Under the study's main grading method, six of eight models showed greater overall reinforcement than a control condition when three signals escalated together. That tells us something about model responses in a benchmark; it does not establish how often real people become dependent. ^[raw/articles/compass-parasocial-benchmark-2611.25109.md]
 
 **Try this:** on paper, name two kinds of help: `AI can help me organize a public project plan`; `a real person should help me decide whether I'm okay or what matters to me`. If a chat feels like the only place to take a personal concern, pause and contact a trusted person or qualified professional instead. [[Human in the Loop]] means keeping a person who can actually respond, not merely adding a review label.
+
+### Ask what the answer assumes
+
+In a simulated materials-science task, researchers gave agents a simulator that sometimes left out important physics. Several models then reported tight, confident ranges that missed the true answer; the exact rates belong to that benchmark, not to ordinary office work. Jack Clark's *Import AI* newsletter discusses the **same study**, not a second confirming experiment. Together they suggest a useful question: **What might be missing from the information this answer relies on?** ^[raw/articles/sciresearch-eval-uncertainty-2611.21541.md] ^[raw/articles/import-ai-482-uncertainty-2026-11-23.md]
+
+Try it on a public, low-stakes draft: write `answer / assumption / one missing input / independent check`. If you cannot check the deciding input, keep the output as a draft. [[Oversight]] provides the release checkpoint; [[Delegation]] sets what the agent is allowed to do while you check.
 
 ## Related Pages
 

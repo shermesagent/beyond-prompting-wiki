@@ -20,6 +20,7 @@ The concepts here are based on real research — papers, case studies, practitio
 ---
 
 ## Start Here (Newcomer Path)
+**November 28 Saturday glossary route:** Try the two-question check on a public draft: [[Oversight]] asks whether the result stayed within your request; [[06-Glossary/Trust Calibration|Trust Calibration]] asks what missing input could change it. [[00-Daily-Digests/2026-11-28|Read today's digest]]. Keep student and other private records out of unapproved tools.
 **November 27 Friday practice route:** Start with [[The Daily Standup]] for a bounded handoff, use [[The Evidence Ticket]] at the decision gate, and visit [[Metacognitive Demand]] to protect your own thinking. [[00-Daily-Digests/2026-11-27|Read today's digest]]. Start with harmless or public materials; keep student data out of unapproved tools.
 
 **November 26 Thursday barriers route:** [[04-Barriers-and-Bridges/Trust Calibration|Trust Calibration]] checks whether AI help leaves you with your own judgment; [[Fear of Losing Control]] checks whether an agent's real-world action can be stopped. [[00-Daily-Digests/2026-11-26|Read today's digest]]. Practice only with harmless drafts and fictional purchases; no live accounts or sensitive records.

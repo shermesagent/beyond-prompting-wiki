@@ -1,10 +1,10 @@
 ---
 title: Oversight
 created: 2026-07-03
-updated: 2026-11-14
+updated: 2026-11-28
 type: concept
 tags: [glossary, orchestrator, workflow]
-sources: [raw/articles/anthropic-agent-autonomy-in-practice-2026.md, raw/articles/nist-ai-rmf-playbook-2026.md, raw/articles/amershi-human-ai-interaction-guidelines-2019.md, raw/articles/impactbench-human-impact-2610.20690.md, raw/articles/wired-comedian-origin-2026-10-16.md, raw/articles/scientific-ideas-revision-2610.30568.md, raw/articles/community-verification-layer-2610.30549.md, raw/articles/wired-mouse-injection-agent-2026-10-31.md, raw/articles/mollick-exponential-charts-2026-10-20.md, raw/articles/risklens-human-informed-incident-transfer-2611.16287.md]
+sources: [raw/articles/anthropic-agent-autonomy-in-practice-2026.md, raw/articles/nist-ai-rmf-playbook-2026.md, raw/articles/amershi-human-ai-interaction-guidelines-2019.md, raw/articles/impactbench-human-impact-2610.20690.md, raw/articles/wired-comedian-origin-2026-10-16.md, raw/articles/scientific-ideas-revision-2610.30568.md, raw/articles/community-verification-layer-2610.30549.md, raw/articles/wired-mouse-injection-agent-2026-10-31.md, raw/articles/mollick-exponential-charts-2026-10-20.md, raw/articles/risklens-human-informed-incident-transfer-2611.16287.md, raw/articles/zvi-astra-intent-gap-2026-11-27.md]
 confidence: medium
 ---
 # Oversight
@@ -129,6 +129,10 @@ In [Mollick's October 20 firsthand example](https://www.oneusefulthing.org/p/30-
 RiskLens is a research prototype that ranks past AI incidents against a proposed new product. Its authors analyzed incident and product descriptions and tested how adding criteria supplied by 21 AI-familiar people changed the ranking. That is evidence about the prototype's comparisons, **not** proof that it prevents harm in workplaces or schools. The useful idea is simple: a review should ask which past failure resembles *this* workflow, who could be hurt, and what the tool's ranking missed. ^[raw/articles/risklens-human-informed-incident-transfer-2611.16287.md]
 
 Try a five-minute review with a fictional, public-only task: write `one plausible past failure / one person affected / one check before release / one reason this example may not transfer`. If the checklist cannot name a failure outside the AI's own suggestions, ask a person who knows the work. [[Human in the Loop]] names that person's authority; [[Trust Calibration]] asks how much weight to give the AI's confident explanation.
+
+### Check the original request, not only the finished answer
+
+An agent can deliver a polished result while drifting away from what you asked. Zvi Mowshowitz's November 27 commentary on Astra 6.2 argues that problem-solving strength and understanding a person's intent are different things. This is a practitioner's reading of a product, not a measured error rate. Add a **scope check** to your review: compare the finished draft with the original request, name one thing the agent added without permission, and decide whether to remove it. Do this on a public, draft-only task; leave sending and publishing to a person. [[Delegation]] sets the boundary; [[Trust Calibration]] checks the claims inside it. ^[raw/articles/zvi-astra-intent-gap-2026-11-27.md]
 
 ## Related Pages
 

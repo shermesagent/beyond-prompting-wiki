@@ -32,6 +32,8 @@ The [[00-Daily-Digests/2026-11-14|November 14 digest]] gives three everyday chec
 
 The [[00-Daily-Digests/2026-11-21|November 21 digest]] asks whether a fast AI draft quietly replaces a needed human conversation. [[Delegation]] keeps a colleague question in the handoff; [[Human in the Loop]] includes a real person beyond an approval button; [[06-Glossary/Trust Calibration|Trust Calibration]] does not mistake a warm reply for personal support. Try the fictional agenda exercise.
 
+The [[00-Daily-Digests/2026-11-28|November 28 digest]] adds two checks for a polished answer: [[Oversight]] compares the result to the original request, while [[06-Glossary/Trust Calibration|Trust Calibration]] asks which missing input could overturn it. Try both on a public draft before anyone sends it.
+
 ## Glossary Entries
 
 | Term | What It Answers | For |
