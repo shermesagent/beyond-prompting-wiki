@@ -1,7 +1,7 @@
 ---
 title: The Delegation Agreement
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-11-29
 type: concept
 tags: [concept, workflow, orchestrator]
 confidence: medium
@@ -9,6 +9,8 @@ sources:
   - raw/articles/stanford-future-of-work-agents.md
   - raw/articles/nist-generative-ai-profile-600-1.md
   - raw/articles/microsoft-frontier-firm-work-trend-2025.md
+  - raw/articles/openai-embedded-assessments-2026.md
+  - raw/articles/apollo-embedded-evaluations-pilot-2026.md
 ---
 
 # The Delegation Agreement
@@ -27,13 +29,17 @@ NIST's voluntary generative-AI risk profile provides a broader reason to think a
 
 A team asks AI to prepare a meeting recap. Everyone agrees it may use the public agenda, one colleague checks the recap against their notes, and the team lead sends the approved version. No one quietly gives the tool access to private personnel or student files.
 
+**Sunday cross-check — the reviewer needs an agreement too.** OpenAI and Apollo describe an assessor pilot with agreed access to records and limits on what can be disclosed. Apollo argues reviewers must also be allowed to explain what they could not examine. These are plans, not completed safety findings. For a small team, the parallel is simple: name which original documents the checker can open and how they flag a missing source. Someone who only sees the AI's finished paragraph cannot check its evidence. [OpenAI](https://openai.com/index/our-first-phase-of-embedded-assessments/) · [Apollo](https://www.apolloresearch.ai/blog/pilot-towards-embedded-evaluations). ^[raw/articles/openai-embedded-assessments-2026.md] ^[raw/articles/apollo-embedded-evaluations-pilot-2026.md]
+
 ## Try This
 
 **Five-minute rehearsal, using only public or fictional material:** Write four lines for one recurring task: `AI PREPARES: ___ / AI MAY READ: ___ / HUMAN CHECKS: ___ / HUMAN DECIDES OR SENDS: ___`. Ask the person who does the work whether that division is actually useful. If they disagree, change the agreement before building the automation. Keep personal or confidential data out of unapproved tools. Put the check and exact approved version in [[The Evidence Ticket]]; use [[The Facilitation Boundary]] when the output shapes a group decision.
 
+Add one line: `REVIEWER CAN SEE: ___ / REVIEWER CANNOT SEE: ___ / HOW TO FLAG A GAP: ___`. If the checker cannot open the original public source, stop at draft. See [[The Pilot Boundary]] before widening the pilot.
+
 ## Related Pages
 
-[[The Facilitation Boundary]] · [[The Evidence Ticket]] · [[First Delegation]] · [[The Authority Switch]]
+[[The Facilitation Boundary]] · [[The Evidence Ticket]] · [[First Delegation]] · [[The Authority Switch]] · [[The Pilot Boundary]]
 
 ## Tags
 

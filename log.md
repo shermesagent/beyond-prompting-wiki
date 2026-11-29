@@ -1769,3 +1769,10 @@ Theme: **Delegation is a redistribution of consequences — and reliability fail
 - Added `raw/articles/zvi-astra-intent-gap-2026-11-27.md`, `raw/articles/sciresearch-eval-uncertainty-2611.21541.md`, `raw/articles/import-ai-482-uncertainty-2026-11-23.md`, and three records in `sources/sources.jsonl`.
 - Created `00-Daily-Digests/2026-11-28.md`; updated `06-Glossary/Oversight.md`, `06-Glossary/Trust Calibration.md`, `06-Glossary/README.md`, and `Home.md`.
 - No new concept page: scope checking and missing-input checking extend existing terms. The benchmark is simulated and the commentary does not establish a classroom or workplace outcome. Practice on public drafts only; keep sensitive records out of unapproved tools.
+
+## [2026-11-29] ingest | Embedded-assessment arrangements and control-assessment proposal
+- Three source synopses filed under `raw/articles/` with body hashes and URLs; three records appended to `sources/sources.jsonl`. These are agent-authored summaries, not verbatim source captures. OpenAI and Apollo describe the same pilot from different viewpoints; METR is a related proposal, not outcome evidence.
+- Updated `02-Key-Concepts/The Delegation Agreement.md` and `02-Key-Concepts/The Pilot Boundary.md` with reviewer-access and alert-to-action exercises. Updated `Home.md` newcomer route and recent updates. Created `00-Daily-Digests/2026-11-29.md`. No new concept page; today's material deepens existing pages.
+
+## [2026-11-29] lint | Sunday structural check
+- Path-aware check of 293 Markdown pages: 0 genuinely missing wikilinks; 0 orphans outside digests; 204 ambiguous pathless link occurrences to duplicate page names and 16 pages over 200 lines remain as pre-existing maintenance candidates. Three new raw synopsis body hashes matched; all 593 JSONL records parsed. No historical mass edits were made.

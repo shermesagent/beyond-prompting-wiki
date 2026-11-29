@@ -20,6 +20,7 @@ The concepts here are based on real research — papers, case studies, practitio
 ---
 
 ## Start Here (Newcomer Path)
+**November 29 Sunday review route:** In a draft-only exercise using public material, use [[The Delegation Agreement]] to give a checker access to the original, then [[The Pilot Boundary]] to trace how a concern reaches a person who can stop the next step. [[00-Daily-Digests/2026-11-29|Read today's digest]]. Keep private records out of unapproved tools.
 **November 28 Saturday glossary route:** Try the two-question check on a public draft: [[Oversight]] asks whether the result stayed within your request; [[06-Glossary/Trust Calibration|Trust Calibration]] asks what missing input could change it. [[00-Daily-Digests/2026-11-28|Read today's digest]]. Keep student and other private records out of unapproved tools.
 **November 27 Friday practice route:** Start with [[The Daily Standup]] for a bounded handoff, use [[The Evidence Ticket]] at the decision gate, and visit [[Metacognitive Demand]] to protect your own thinking. [[00-Daily-Digests/2026-11-27|Read today's digest]]. Start with harmless or public materials; keep student data out of unapproved tools.
 
@@ -112,10 +113,15 @@ Daily curated research digests — what we found, what it means, and how to use 
 
 ## Recent Updates
 
-_Last 7 days of activity._
+_Latest activity first; historical updates remain below._
 
 | Date | What Changed |
 |------|-------------|
+| 2026-11-29 | Day 7 cross-section: three assessment plans clarify reviewer access and alert-to-action handoffs. [[The Delegation Agreement]] and [[The Pilot Boundary]] deepened; Sunday lint run. [[00-Daily-Digests/2026-11-29|Read the digest]]. |
+| 2026-11-28 | Day 6 glossary: scope and missing-input checks added to [[Oversight]] and [[06-Glossary/Trust Calibration|Trust Calibration]]. [[00-Daily-Digests/2026-11-28|Read the digest]]. |
+| 2026-11-27 | Day 5 practice: [[The Daily Standup]] and [[The Evidence Ticket]] sharpened the bounded handoff. [[00-Daily-Digests/2026-11-27|Read the digest]]. |
+| 2026-11-26 | Day 4 barriers: [[04-Barriers-and-Bridges/Trust Calibration|Trust Calibration]] and [[Fear of Losing Control]] deepened. [[00-Daily-Digests/2026-11-26|Read the digest]]. |
+| 2026-11-25 | Day 3 real-world: [[The Pilot Boundary]], [[The School District Shift]] and [[Small Business Automation]] deepened. [[00-Daily-Digests/2026-11-25|Read the digest]]. |
 | 2026-11-24 | Day 2 concepts: three preprints suggest tracking open claims, testing recovery from unreliable help, and bounding a meeting scout's job. [[Verification Debt]] created; [[Task Decomposition]] and [[Delegation Thinking]] updated. [[00-Daily-Digests/2026-11-24|Read the digest]]. |
 | 2026-11-23 | Day 1 shift: three preprints suggest an outside standard, a human checker and a reset when conditions change. [[Standard-Anchored Delegation]] created; [[The Operator Mindset]] and [[The Orchestrator Mindset]] updated. [[00-Daily-Digests/2026-11-23|Read the digest]]. |
 | 2026-11-22 | Day 7 cross-section: three sources inform a four-line handoff agreement; [[The Delegation Agreement]] created and [[The Facilitation Boundary]] and [[The Evidence Ticket]] updated. [[00-Daily-Digests/2026-11-22|Read the digest]]. |
