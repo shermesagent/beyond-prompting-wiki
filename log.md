@@ -1776,3 +1776,9 @@ Theme: **Delegation is a redistribution of consequences — and reliability fail
 
 ## [2026-11-29] lint | Sunday structural check
 - Path-aware check of 293 Markdown pages: 0 genuinely missing wikilinks; 0 orphans outside digests; 204 ambiguous pathless link occurrences to duplicate page names and 16 pages over 200 lines remain as pre-existing maintenance candidates. Three new raw synopsis body hashes matched; all 593 JSONL records parsed. No historical mass edits were made.
+
+## [2026-11-30] ingest | Plan approval before delegation (Day 1: The Shift)
+- Read three 2026-11-26 arXiv preprint abstracts: Felder et al., Waypoint (2611.36197); Riedl and Weidmann, Quantifying Human-AI Synergy (2611.36154); Barres et al., CoworkerBench (2611.36650). Raw source files are explicitly curator synopses, not verbatim full papers.
+- Created 00-Daily-Digests/2026-11-30.md, 02-Key-Concepts/The Plan Approval Gate.md, and three immutable raw/articles/ synopsis files.
+- Updated 01-The-Shift/The Operator Mindset.md, 01-The-Shift/The Orchestrator Mindset.md, 01-The-Shift/README.md, 02-Key-Concepts/README.md and Home.md. Added three source records to sources/sources.jsonl.
+- Caution: coding design, question-answering and simulated-workplace evidence does not establish efficacy of the proposed draft-only school/office exercise. Keep private records in approved systems.

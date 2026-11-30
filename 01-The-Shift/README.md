@@ -1,4 +1,5 @@
 # 01 — The Shift
+**November 30 route:** Start with the solo-versus-assisted check in [[The Operator Mindset]], then use [[The Plan Approval Gate]] before trying the draft-only handoff in [[The Orchestrator Mindset]]. [[00-Daily-Digests/2026-11-30|Read the digest]].
 
 You might be here because something about the way you use AI doesn't quite feel right — you type a prompt, get an answer, tweak the prompt, try again, and somewhere in that loop you think, *there has to be more than this.* There is. And it starts here.
 

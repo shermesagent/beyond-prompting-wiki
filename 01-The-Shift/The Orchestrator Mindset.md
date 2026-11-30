@@ -281,6 +281,12 @@ A [qualitative framework for long-running human–AI work](https://arxiv.org/abs
 
 **Try in five minutes:** For a fictional public event notice, write `SOURCE / MAY DRAFT / WHO CHECKS / RECHECK WHEN`. Change the event date or the AI's access; stop and update the handoff before trusting the old test. Never infer approval for student or personnel data from a public-data rehearsal.
 
+## Approve the Plan Before the Action (November 2026)
+
+A [coding-agent design study](https://arxiv.org/abs/2611.36197) makes the plan itself reviewable: people can challenge assumptions and add acceptance checks before authorizing implementation. In a different [simulated-office benchmark](https://arxiv.org/abs/2611.36650), agents performed technical checks more reliably than organizational ones such as knowing when not to promise or share. Neither paper establishes an outcome for your organization. The transferable design move is a *specific* pre-action pause: `ASSUMPTION / ALLOWED DRAFT / REQUIRES APPROVAL / PROOF`. Do not treat a plan approval as blanket permission to send. See [[The Plan Approval Gate]] and [[The Delegation Agreement]].
+
+**Try in five minutes:** Ask AI to plan a fictional public event notice. Change the event date in the source. Does its plan name the source, catch the changed assumption and leave sending to a person? If not, revise the plan before generating the draft. Keep private records out of unapproved tools.
+
 ## Try This
 
 Take the mechanical sequences you circled in [[The Operator Mindset]] exercise. Pick the simplest one and write it as a single instruction that starts with a goal, not a step. For example, instead of "First do X, then do Y, then do Z," write: "Produce Z. You have access to X and Y. Figure out the order." Run it. Compare the result to your manual process. Where did the AI make different choices than you would have? Were they wrong, or just different?

@@ -1,4 +1,5 @@
 # 02 — Key Concepts
+**November 30 plan-review route:** [[The Plan Approval Gate]] turns a proposed AI action into a reviewable draft-only plan; pair it with [[The Delegation Agreement]] to name permissions and [[The Pilot Boundary]] to keep the trial small. [[00-Daily-Digests/2026-11-30|Read the Monday digest]].
 **November 25 real-world route:** [[The Pilot Boundary]] separates a useful trial from a real decision; apply it to [[The School District Shift]] and [[Small Business Automation]]. [[00-Daily-Digests/2026-11-25|Read the digest]].
 
 

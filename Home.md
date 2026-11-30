@@ -20,6 +20,8 @@ The concepts here are based on real research — papers, case studies, practitio
 ---
 
 ## Start Here (Newcomer Path)
+**November 30 Monday route:** Compare a public question answered alone and with AI in [[The Operator Mindset]], then try the draft-only [[The Plan Approval Gate]] before exploring [[The Orchestrator Mindset]]. [[00-Daily-Digests/2026-11-30|Read today's digest]]. Keep private records out of unapproved tools.
+
 **November 29 Sunday review route:** In a draft-only exercise using public material, use [[The Delegation Agreement]] to give a checker access to the original, then [[The Pilot Boundary]] to trace how a concern reaches a person who can stop the next step. [[00-Daily-Digests/2026-11-29|Read today's digest]]. Keep private records out of unapproved tools.
 **November 28 Saturday glossary route:** Try the two-question check on a public draft: [[Oversight]] asks whether the result stayed within your request; [[06-Glossary/Trust Calibration|Trust Calibration]] asks what missing input could change it. [[00-Daily-Digests/2026-11-28|Read today's digest]]. Keep student and other private records out of unapproved tools.
 **November 27 Friday practice route:** Start with [[The Daily Standup]] for a bounded handoff, use [[The Evidence Ticket]] at the decision gate, and visit [[Metacognitive Demand]] to protect your own thinking. [[00-Daily-Digests/2026-11-27|Read today's digest]]. Start with harmless or public materials; keep student data out of unapproved tools.
@@ -117,6 +119,7 @@ _Latest activity first; historical updates remain below._
 
 | Date | What Changed |
 |------|-------------|
+| 2026-11-30 | Day 1 Shift: three preprints on collaboration skill, plan review, and permission boundaries; [[The Operator Mindset]] and [[The Orchestrator Mindset]] deepened and [[The Plan Approval Gate]] created. [[00-Daily-Digests/2026-11-30|Read the digest]]. |
 | 2026-11-29 | Day 7 cross-section: three assessment plans clarify reviewer access and alert-to-action handoffs. [[The Delegation Agreement]] and [[The Pilot Boundary]] deepened; Sunday lint run. [[00-Daily-Digests/2026-11-29|Read the digest]]. |
 | 2026-11-28 | Day 6 glossary: scope and missing-input checks added to [[Oversight]] and [[06-Glossary/Trust Calibration|Trust Calibration]]. [[00-Daily-Digests/2026-11-28|Read the digest]]. |
 | 2026-11-27 | Day 5 practice: [[The Daily Standup]] and [[The Evidence Ticket]] sharpened the bounded handoff. [[00-Daily-Digests/2026-11-27|Read the digest]]. |

@@ -199,6 +199,12 @@ In [interviews with teachers in Punjab, Pakistan](https://arxiv.org/abs/2611.275
 
 **Try in five minutes:** With fictional event details, put the draft and public calendar side by side; circle every detail you cannot verify. Do not publish the rehearsal or upload student or personnel data to an unapproved tool. If the job has no inspectable standard, keep the decision with a person.
 
+## Check Whether AI Improved the Work, Not Just the Speed (November 2026)
+
+A [question-answering study](https://arxiv.org/abs/2611.36154) found that skill at working *with* AI differed from skill at answering alone. In a second advice dataset, following wrong advice hurt performance. These are research-task results, not a measure of how a teacher or office team will perform. The practical question for an operator: did AI help you make a better decision, or merely make agreement easier? See [[The Plan Approval Gate]] and [[The Orchestrator Mindset]].
+
+**Try in five minutes:** With a public, low-stakes question, write your own answer first. Ask AI, open the original source, then mark one thing it improved and one thing you had to verify. Keep the answer as a draft if the source does not support it.
+
 ## Try This
 
 Pick one task you do with AI at least twice a week. Write down every step you take — every prompt, every edit, every check. Now ask: which of those steps are truly judgment calls, and which are mechanical sequences you could teach someone else? The mechanical ones are your first candidates for delegation. Circle them.
