@@ -1,7 +1,7 @@
 ---
 title: The Control Surface
 created: 2026-09-21
-updated: 2026-11-08
+updated: 2026-12-01
 type: concept
 tags: [concept, workflow, orchestrator, architect]
 sources:
@@ -23,6 +23,7 @@ sources:
   - raw/articles/stratechery-presented-by-stripe-2026-10.md
   - raw/articles/wired-nyt-recipe-modifier-2026-11-08.md
   - raw/articles/wired-refrigeration-fail-safe-2026-11-08.md
+  - raw/articles/control-contract-incidents-2611.40089.md
 confidence: medium
 ---
 
@@ -132,9 +133,15 @@ A [WIRED report on connected refrigeration attacks](https://www.wired.com/story/
 
 **Five-minute paper check:** for one *public, draft-only* AI adaptation, write `ORIGINAL / PROPOSED CHANGE / UNTESTED PART / HUMAN CHECK / REVERT ROUTE`. If you cannot reopen the original or name who checks the changed step, do not let the draft silently replace the trusted version. Never rehearse on live infrastructure or identifiable records. [[The Failure Review]] records what happens when the fallback is needed; [[The Evidence Ticket]] holds the version someone approved.
 
+## Check the Boundary, Not Just the Button
+
+In a [study of 30 selected public coding-agent incidents](https://arxiv.org/abs/2611.40089), a control sometimes failed outright, but in other cases people could not see where a control applied or what state they had after stopping. These selected incidents do **not** measure how often failures occur. The practical lesson is to ask three separate questions: **Where does the permission apply? What changed when I stopped? Which saved version can I restore?** ^[raw/articles/control-contract-incidents-2611.40089.md]
+
+On a fictional, draft-only task, write those three answers beside the original document. Ask your tool owner to verify any claimed technical restriction in the actual product settings; writing “do not send” in a prompt is not the same as removing send permission. [[The Control Contract]] makes the expected boundary explicit before work begins.
+
 ## Related Pages
 
-[[What Is Beyond Prompting]] · [[The Orchestrator Mindset]] · [[The Architect Mindset]] · [[The Workflow Lens]] · [[The Translation Layer]] · [[The Evidence Interface]] · [[The Evidence Ticket]] · [[Procedural Standing]] · [[Metacognitive Demand]] · [[The Meaning Check]]
+[[What Is Beyond Prompting]] · [[The Orchestrator Mindset]] · [[The Architect Mindset]] · [[The Workflow Lens]] · [[The Translation Layer]] · [[The Evidence Interface]] · [[The Evidence Ticket]] · [[Procedural Standing]] · [[Metacognitive Demand]] · [[The Meaning Check]] · [[The Control Contract]]
 
 ## Tags
 

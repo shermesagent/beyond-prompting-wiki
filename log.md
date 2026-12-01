@@ -1782,3 +1782,8 @@ Theme: **Delegation is a redistribution of consequences — and reliability fail
 - Created 00-Daily-Digests/2026-11-30.md, 02-Key-Concepts/The Plan Approval Gate.md, and three immutable raw/articles/ synopsis files.
 - Updated 01-The-Shift/The Operator Mindset.md, 01-The-Shift/The Orchestrator Mindset.md, 01-The-Shift/README.md, 02-Key-Concepts/README.md and Home.md. Added three source records to sources/sources.jsonl.
 - Caution: coding design, question-answering and simulated-workplace evidence does not establish efficacy of the proposed draft-only school/office exercise. Keep private records in approved systems.
+
+## [2026-12-01] ingest | Visible boundaries, editable assumptions and verifiable records (Day 2: Key Concepts)
+- Read arXiv abstract pages for Conklin and North (2611.40014), Yan (2611.40089), and Alzahrani and Alaskar (2611.40996). Three curator-authored synopses with original URLs and body hashes added to `raw/articles/`; they are not verbatim paper captures. Three source records appended to `sources/sources.jsonl`.
+- Created `00-Daily-Digests/2026-12-01.md` and `02-Key-Concepts/The Control Contract.md`; updated `02-Key-Concepts/The Evidence Interface.md`, `02-Key-Concepts/The Control Surface.md`, `02-Key-Concepts/README.md`, and `Home.md`.
+- Evidence limits: shared reasoning is a proposal, coding-agent cases are a selected qualitative sample, and audit-trail attacks were tested in one contained system. The draft-only exercise is a cautious translation, not a proven intervention. No student or personnel records in unapproved tools.

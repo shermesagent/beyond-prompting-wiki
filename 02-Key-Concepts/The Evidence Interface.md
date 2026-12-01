@@ -1,7 +1,7 @@
 ---
 title: The Evidence Interface
 created: 2026-09-13
-updated: 2026-11-10
+updated: 2026-12-01
 type: concept
 tags: [concept, workflow, orchestrator]
 sources:
@@ -18,6 +18,8 @@ sources:
   - raw/articles/willison-census-question-change-2026-11-02.md
   - raw/articles/known-good-known-bad-2611.11673.md
   - raw/articles/wording-matters-ai-policy-2611.11072.md
+  - raw/articles/shared-reasoning-workspace-2611.40014.md
+  - raw/articles/clinical-agent-audit-trail-2611.40996.md
 confidence: medium
 ---
 
@@ -100,9 +102,15 @@ When an AI flags a problem, ask for **two artifacts**: the specific source-backe
 
 The same evidence principle applies to rules: a policy that says what is forbidden but lacks an approved-use example or a clear review route is hard to follow in practice. University policy interviews describe uncertainty and faculty approval workload, not causal effects of one wording choice. On a team policy card, name the local policy owner and the route for questions before changing the rule. [Mehreen and colleagues, preprint](https://arxiv.org/abs/2611.11072). ^[raw/articles/wording-matters-ai-policy-2611.11072.md]
 
+## Keep the Reasoning Editable, but Verify the Record
+
+A [proposed shared reasoning workspace](https://arxiv.org/abs/2611.40014) puts assumptions, answers and evidence where a person can inspect and revise them before the next AI response. It is a prototype with an evaluation agenda, not evidence that this interface improves outcomes. For a public, draft-only task, keep an `ASSUMPTION / SOURCE / CHANGE MADE` note beside the draft and check that the changed assumption appears in the next version. The AI's explanation is a useful map of what to inspect, not independent proof. ^[raw/articles/shared-reasoning-workspace-2611.40014.md]
+
+In [tests of one clinical-research agent system](https://arxiv.org/abs/2611.40996), a forged sender could appear in a seemingly authoritative audit record; verifying identity through credentials prevented the tested attempts in the hardened system. That is not a measured risk rate for everyday tools. For your own low-stakes workflow, ask whether a log entry's author comes from an independently checked system or merely an AI-written statement. Where you cannot tell, keep a person at the approval gate. See [[The Control Contract]]. ^[raw/articles/clinical-agent-audit-trail-2611.40996.md]
+
 ## Related Pages
 
-[[The Review-First Pattern]] · [[Trust Calibration]] · [[Build a Tiny Pipeline]] · [[The Daily Standup]] · [[The Disclosure Clock]] · [[Communication Primitives]] · [[The Echo Check]] · [[The Confidence Gap]] · [[Run-to-Run Variance]] · [[The Known-Case Check]]
+[[The Review-First Pattern]] · [[Trust Calibration]] · [[Build a Tiny Pipeline]] · [[The Daily Standup]] · [[The Disclosure Clock]] · [[Communication Primitives]] · [[The Echo Check]] · [[The Confidence Gap]] · [[Run-to-Run Variance]] · [[The Known-Case Check]] · [[The Control Contract]]
 
 ## Tags
 

@@ -2,7 +2,7 @@
 
 > A living guide to the **operator → orchestrator shift**. If you've ever typed a prompt and thought "there has to be more than this" — start here.
 
-_133 pages across 6 sections. Updated daily. Git-backed, human-readable, cross-linked._
+_134 pages across 6 sections. Updated daily. Git-backed, human-readable, cross-linked._
 
 ---
 
@@ -20,6 +20,7 @@ The concepts here are based on real research — papers, case studies, practitio
 ---
 
 ## Start Here (Newcomer Path)
+**December 1 Tuesday route:** Start at [[The Control Contract]] to name what AI may do, what stopping means and where the original lives. Then use [[The Evidence Interface]] to check the proof and [[The Control Surface]] to find the real pause control. [[00-Daily-Digests/2026-12-01|Read today's digest]]. Use only public or fictional material in unapproved tools.
 **November 30 Monday route:** Compare a public question answered alone and with AI in [[The Operator Mindset]], then try the draft-only [[The Plan Approval Gate]] before exploring [[The Orchestrator Mindset]]. [[00-Daily-Digests/2026-11-30|Read today's digest]]. Keep private records out of unapproved tools.
 
 **November 29 Sunday review route:** In a draft-only exercise using public material, use [[The Delegation Agreement]] to give a checker access to the original, then [[The Pilot Boundary]] to trace how a concern reaches a person who can stop the next step. [[00-Daily-Digests/2026-11-29|Read today's digest]]. Keep private records out of unapproved tools.
@@ -119,6 +120,7 @@ _Latest activity first; historical updates remain below._
 
 | Date | What Changed |
 |------|-------------|
+| 2026-12-01 | Day 2 concepts: three preprints sharpen permission boundaries, editable evidence and trustworthy records; [[The Control Contract]] created, [[The Evidence Interface]] and [[The Control Surface]] deepened. [[00-Daily-Digests/2026-12-01|Read the digest]]. |
 | 2026-11-30 | Day 1 Shift: three preprints on collaboration skill, plan review, and permission boundaries; [[The Operator Mindset]] and [[The Orchestrator Mindset]] deepened and [[The Plan Approval Gate]] created. [[00-Daily-Digests/2026-11-30|Read the digest]]. |
 | 2026-11-29 | Day 7 cross-section: three assessment plans clarify reviewer access and alert-to-action handoffs. [[The Delegation Agreement]] and [[The Pilot Boundary]] deepened; Sunday lint run. [[00-Daily-Digests/2026-11-29|Read the digest]]. |
 | 2026-11-28 | Day 6 glossary: scope and missing-input checks added to [[Oversight]] and [[06-Glossary/Trust Calibration|Trust Calibration]]. [[00-Daily-Digests/2026-11-28|Read the digest]]. |

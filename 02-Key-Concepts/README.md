@@ -1,4 +1,5 @@
 # 02 — Key Concepts
+**December 1 control route:** [[The Control Contract]] names scope, stop result and restore point; [[The Control Surface]] identifies the real handles; [[The Evidence Interface]] asks who or what actually verified the record. [[00-Daily-Digests/2026-12-01|Read the Tuesday digest]].
 **November 30 plan-review route:** [[The Plan Approval Gate]] turns a proposed AI action into a reviewable draft-only plan; pair it with [[The Delegation Agreement]] to name permissions and [[The Pilot Boundary]] to keep the trial small. [[00-Daily-Digests/2026-11-30|Read the Monday digest]].
 **November 25 real-world route:** [[The Pilot Boundary]] separates a useful trial from a real decision; apply it to [[The School District Shift]] and [[Small Business Automation]]. [[00-Daily-Digests/2026-11-25|Read the digest]].
 
@@ -37,6 +38,7 @@ You don't need to read them in order. Jump to whichever title grabs you. But if 
 
 1. **[[Task Decomposition]]** — the single most important skill. Start here.
 2. **[[Delegation Thinking]]** — the mental shift that makes everything else click.
+   **[[The Control Contract]]** — write down the boundary, stop result and restore point before you hand over a task.
 3. **[[Trust Calibration]]** — the practical judgment call you'll make every day.
 4. **[[Cognitive Surrender]]** — the trap to watch for.
 5. **[[Friction by Design]]** — the counterintuitive practice that keeps your judgment alive.
