@@ -1,13 +1,19 @@
 ---
 title: From Prompt to Pipeline
 created: 2026-06-21
-updated: 2026-11-11
+updated: 2026-12-02
 type: story
 tags: [story, orchestrator, workflow]
-sources: [raw/articles/looks-fine-oversight-2610.27801.md, raw/articles/teacher-cultural-distance-2509.10780-v2.md, raw/articles/engineering-assessment-evidence-2610.36413.md, raw/articles/agentic-path-maps-2611.04183.md, raw/articles/organizational-difficulty-benchmark-2611.03494.md, raw/articles/uneven-ai-use-teams-2611.14154.md, raw/articles/trust-verify-audit-attribute-2611.13042.md]
+sources: [raw/articles/looks-fine-oversight-2610.27801.md, raw/articles/teacher-cultural-distance-2509.10780-v2.md, raw/articles/engineering-assessment-evidence-2610.36413.md, raw/articles/agentic-path-maps-2611.04183.md, raw/articles/organizational-difficulty-benchmark-2611.03494.md, raw/articles/uneven-ai-use-teams-2611.14154.md, raw/articles/trust-verify-audit-attribute-2611.13042.md, raw/articles/effort-opacity-code-review-2612.00544.md]
 confidence: medium
 ---
 # From Prompt to Pipeline
+
+## Give the next reviewer something to work with (December 2 research lens)
+
+In a study of contributions to major software projects, AI-assisted submissions received less detailed feedback and were more likely to be rejected even after the author adjusted for code quality. A separate preregistered developer experiment held code constant and found that visible evidence of contributor effort increased review priority even when AI assistance was disclosed. This is evidence about *software review*, not a measured result for Mara's fictional content team. [Chopra](https://arxiv.org/abs/2612.00544).
+
+The practical translation for a draft pipeline: before you hand a generated draft to a colleague, attach three lines — `I checked [specific claim] / I changed [specific section] / Please review [specific uncertainty]`. That makes the human's work and the next decision visible. Test it on public or fictional copy first; do not assume the research proves this exact habit will change response rates in your office. See [[The Review-First Pattern]] and [[The Evidence Ticket]].
 
 > **Illustrative composite, not measured outcomes.** Mara, her dialogue and the hours/results in the story are invented examples, not a verified customer case or trial. The sourced research sections below must be read separately from this scenario.
 

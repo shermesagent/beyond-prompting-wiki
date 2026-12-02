@@ -85,6 +85,7 @@ For the full autonomy map, see [[The Capability Ladder]].
 ### [[03-Real-World/README|03 — Real World Stories]]
 Case studies, transformation stories, and honest failure postmortems.
 → [[From Prompt to Pipeline]] · [[The School District Shift]] · [[Small Business Automation]]
+→ [[00-Daily-Digests/2026-12-02|December 2: Test the handoff in the real world]] — a decision diary, a keyboard-only completion check and a specific review request.
 
 ### [[04-Barriers-and-Bridges/README|04 — Barriers & Bridges]]
 What holds people back — and how to cross.
@@ -120,6 +121,7 @@ _Latest activity first; historical updates remain below._
 
 | Date | What Changed |
 |------|-------------|
+| 2026-12-02 | Day 3 real-world lens: NYC Parks deployment, public-benefit form accessibility and developer review research inform [[The School District Shift]] and [[From Prompt to Pipeline]]. [[00-Daily-Digests/2026-12-02|Read the digest]]. |
 | 2026-12-01 | Day 2 concepts: three preprints sharpen permission boundaries, editable evidence and trustworthy records; [[The Control Contract]] created, [[The Evidence Interface]] and [[The Control Surface]] deepened. [[00-Daily-Digests/2026-12-01|Read the digest]]. |
 | 2026-11-30 | Day 1 Shift: three preprints on collaboration skill, plan review, and permission boundaries; [[The Operator Mindset]] and [[The Orchestrator Mindset]] deepened and [[The Plan Approval Gate]] created. [[00-Daily-Digests/2026-11-30|Read the digest]]. |
 | 2026-11-29 | Day 7 cross-section: three assessment plans clarify reviewer access and alert-to-action handoffs. [[The Delegation Agreement]] and [[The Pilot Boundary]] deepened; Sunday lint run. [[00-Daily-Digests/2026-11-29|Read the digest]]. |

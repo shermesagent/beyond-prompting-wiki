@@ -1,13 +1,21 @@
 ---
 title: The School District Shift
 created: 2026-06-21
-updated: 2026-11-25
+updated: 2026-12-02
 type: story
 tags: [story, orchestrator, workflow]
-sources: [raw/articles/valiassist-feedback-validation-2610.27248.md, raw/articles/math-feedback-exam-performance-2610.27881.md, raw/articles/teacher-cultural-distance-2509.10780-v2.md, raw/articles/peers4u-math-2610.37238.md, raw/articles/engineering-assessment-evidence-2610.36413.md, raw/articles/student-agency-journals-2611.04783.md, raw/articles/organizational-difficulty-benchmark-2611.03494.md, raw/articles/perspicacious-instructional-design-2611.13549.md, raw/articles/trust-verify-audit-attribute-2611.13042.md, raw/articles/ai-as-anchor-stakeholder-sequencing-2611.22740.md, raw/articles/ai4osn-researcher-control-2611.22006.md, raw/articles/jamn-bot-policy-assistant-2611.32266.md, raw/articles/simulated-survey-pretest-2611.31532.md, raw/articles/rapid-exploratory-maps-2611.31693.md]
+sources: [raw/articles/valiassist-feedback-validation-2610.27248.md, raw/articles/math-feedback-exam-performance-2610.27881.md, raw/articles/teacher-cultural-distance-2509.10780-v2.md, raw/articles/peers4u-math-2610.37238.md, raw/articles/engineering-assessment-evidence-2610.36413.md, raw/articles/student-agency-journals-2611.04783.md, raw/articles/organizational-difficulty-benchmark-2611.03494.md, raw/articles/perspicacious-instructional-design-2611.13549.md, raw/articles/trust-verify-audit-attribute-2611.13042.md, raw/articles/ai-as-anchor-stakeholder-sequencing-2611.22740.md, raw/articles/ai4osn-researcher-control-2611.22006.md, raw/articles/jamn-bot-policy-assistant-2611.32266.md, raw/articles/simulated-survey-pretest-2611.31532.md, raw/articles/rapid-exploratory-maps-2611.31693.md, raw/articles/nyc-parks-deployment-2612.02312.md, raw/articles/agent-forms-keyboard-access-2612.02028.md]
 confidence: medium
 ---
 # The School District Shift
+
+## A real deployment has a people trail and a task test (December 2 research lens)
+
+NYC Parks and academic collaborators described two *real* public-sector data projects: planning street-tree planting for heat-vulnerable areas and a service-request dashboard. Stakeholder decisions, iterations and failed attempts shaped the work; the finished tool alone did not tell that story. This was not a school-district AI-agent rollout, and the paper does not establish that an agent produced better outcomes. [Chiang and colleagues](https://arxiv.org/abs/2612.02312).
+
+For a **fictional, public-information district pilot**, try a one-page decision diary: `request / who is affected / draft / reviewer / revision or stop`. Record where a handoff failed as well as where it worked. This is a practice adapted from the public-service case, not a proven school intervention. See [[The Pilot Boundary]] and [[The Evidence Ticket]].
+
+A second study gives the diary a usable finish line. Across three open-source public-benefit apps, the tested AI code changes did not break keyboard completion, but the author's planted barriers on one app escaped the ordinary checks, and an accessibility scanner missed the keyboard barriers. So do not claim AI-authored forms *typically* fail, or that a green scan proves access. If an approved team changes a public-facing form, ask a person to complete a fictional application **keyboard-only** from start to finish; arrange appropriate screen-reader testing too. Keep any real applicant, student or accommodation data out of unapproved tools. [Thapa](https://arxiv.org/abs/2612.02028). See [[The Review-First Pattern]].
 
 ## A policy-answer pilot is not a policy decision (November 25 research lens)
 
