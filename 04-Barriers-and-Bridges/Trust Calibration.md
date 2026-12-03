@@ -1,7 +1,7 @@
 ---
 title: Trust Calibration
 created: 2026-07-16
-updated: 2026-11-26
+updated: 2026-12-03
 type: concept
 tags: [barrier, mindset, skill]
 sources:
@@ -21,6 +21,7 @@ sources:
   - raw/articles/openai-data-agent-put-data-to-work-2026-09-10.md
   - raw/articles/feedback-overrides-reflection-2610.19991.md
   - raw/articles/nurse-scheduling-uncertainty-2610.18679.md
+  - raw/articles/counterfeit-agency-2612.04312.md
 confidence: high
 ---
 
@@ -311,6 +312,12 @@ Fast, polished help can still crowd out the part a person wanted to do. In a gra
 **Try this on a harmless draft:** ask for two questions before asking for replacement prose. Afterward, check whether the final words and decisions still feel like yours. For a different task, do not carry over trust from a dazzling demonstration: Mollick's [hands-on essay](https://www.oneusefulthing.org/p/fable-52-and-jagged-agi) argues that impressive ability remains uneven. Ask what changed and recheck the result against the original source. This is a practice check, not a validated measure of agency. ^[raw/articles/fable-52-jagged-agi-mollick-2026-11-09.md]
 
 See [[Fear of Losing Control]] for the stop condition and [[The Pilot Boundary]] for why one good trial is not deployment approval.
+
+## When a Polished Idea Feels More Ready Than It Is
+
+In a small creative-design workshop, participants rated AI-assisted concepts more favorably than independent design professionals did; the gap was larger for collaborative concepts. This does not show the same effect in schools or other workplaces. ^[raw/articles/counterfeit-agency-2612.04312.md]
+
+**Try this with a public or fictional draft:** write one success criterion before generating anything, then ask a reviewer to judge the result against it without seeing your own rating. Compare notes and revise before sharing. [[The Engagement Gap]] covers the real-world handoff; [[The Absent Person Test]] covers anyone who may be affected by the draft or its inputs.
 
 ## Related Pages
 

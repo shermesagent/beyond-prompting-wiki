@@ -1792,3 +1792,9 @@ Theme: **Delegation is a redistribution of consequences — and reliability fail
 - Day 3 rotation: real-world stories. Published `00-Daily-Digests/2026-12-02.md` and updated `03-Real-World/The School District Shift.md`, `03-Real-World/From Prompt to Pipeline.md`, `03-Real-World/README.md`, and `Home.md`.
 - Ingested three research preprints into `raw/articles/nyc-parks-deployment-2612.02312.md`, `raw/articles/agent-forms-keyboard-access-2612.02028.md`, and `raw/articles/effort-opacity-code-review-2612.00544.md`; appended three accepted records to `sources/sources.jsonl`. Raw articles are explicitly curator-authored synopses rather than verbatim source captures.
 - Boundaries: NYC Parks work is not a district agent deployment; accessibility tests on selected applications do not establish a general failure rate; software-review findings are not a measured outcome for educators. No new concept page: existing review, pilot and evidence concepts suffice.
+## [2026-12-03] ingest | A Handoff Is Not a Green Light
+- Added three arXiv abstract-based source synopses to raw/articles/: champion-tool-diffusion-2612.02884.md, consent-four-conditions-2612.03868.md, counterfeit-agency-2612.04312.md. Each is explicitly a synopsis, not a full-paper extract.
+- Appended their records to sources/sources.jsonl.
+- Created 00-Daily-Digests/2026-12-03.md.
+- Updated 04-Barriers-and-Bridges/The Engagement Gap.md, The Absent Person Test.md, Trust Calibration.md and README.md; updated Home.md navigation. No new concept page: existing pages cover the three source themes.
+- Evidence limits: simulated tool diffusion is not observed adoption; consent article is a normative account, not school legal advice; design ratings are from a small workshop, not a school study. Recommend only low-risk, approved, public-material pilots; keep personal/student data out of unapproved tools.

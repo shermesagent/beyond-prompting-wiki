@@ -101,7 +101,7 @@ Plain-language definitions of every key term.
 
 ### 00-Daily-Digests
 Daily curated research digests — what we found, what it means, and how to use it.
-→ [[00-Daily-Digests/2026-11-24|Today's Digest]] · [[00-Daily-Digests/2026-11-23|Previous Digest]]
+→ [[00-Daily-Digests/2026-12-03|Today's Digest]] · [[00-Daily-Digests/2026-12-02|Previous Digest]]
 
 ---
 
@@ -121,6 +121,7 @@ _Latest activity first; historical updates remain below._
 
 | Date | What Changed |
 |------|-------------|
+| 2026-12-03 | Day 4 barriers: tool listings need real handoffs, consent has limits where nonusers are affected, and polished ideas need an independent check. Updated [[The Engagement Gap]], [[The Absent Person Test]] and [[04-Barriers-and-Bridges/Trust Calibration|Trust Calibration]]. [[00-Daily-Digests/2026-12-03|Read the digest]]. |
 | 2026-12-02 | Day 3 real-world lens: NYC Parks deployment, public-benefit form accessibility and developer review research inform [[The School District Shift]] and [[From Prompt to Pipeline]]. [[00-Daily-Digests/2026-12-02|Read the digest]]. |
 | 2026-12-01 | Day 2 concepts: three preprints sharpen permission boundaries, editable evidence and trustworthy records; [[The Control Contract]] created, [[The Evidence Interface]] and [[The Control Surface]] deepened. [[00-Daily-Digests/2026-12-01|Read the digest]]. |
 | 2026-11-30 | Day 1 Shift: three preprints on collaboration skill, plan review, and permission boundaries; [[The Operator Mindset]] and [[The Orchestrator Mindset]] deepened and [[The Plan Approval Gate]] created. [[00-Daily-Digests/2026-11-30|Read the digest]]. |

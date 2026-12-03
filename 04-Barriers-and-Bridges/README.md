@@ -34,6 +34,8 @@ Each barrier page follows the same structure. We name what's happening, explain 
 | [[The Fairness Dashboard Trap]] | A fairness score looks better while the people carrying mistakes do not benefit | Check who is wrongly flagged or missed, vendor limits, and the route to human review |
 
 ## How to Use This Section
+December 3 route: [[The Engagement Gap]] asks whether a listed tool reached a real colleague; [[The Absent Person Test]] asks whose data or choices the pilot could affect; [[04-Barriers-and-Bridges/Trust Calibration|Trust Calibration]] adds an independent review before release. Try on approved, public-material examples; the three source abstracts and their limits are in [[00-Daily-Digests/2026-12-03|the December 3 digest]].
+
 November 26 route: [[04-Barriers-and-Bridges/Trust Calibration|Trust Calibration]] asks whether help keeps your voice; [[Fear of Losing Control]] asks whether you can stop a real-world action. Practice first with a harmless draft and a fictional purchase, not live accounts or student data. [[00-Daily-Digests/2026-11-26|Read the digest]] for evidence and limits.
 
 November 19 route: [[Trust Calibration]] helps you test a review against a known mistake; [[No One to Blame]] asks whether a named approver has a real chance to stop or correct release. Try both with a harmless draft. [[00-Daily-Digests/2026-11-19|Read the research digest]] for the studies and their limits.

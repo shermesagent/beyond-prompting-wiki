@@ -1,7 +1,7 @@
 ---
 title: The Engagement Gap
 created: 2026-07-04
-updated: 2026-11-12
+updated: 2026-12-03
 type: concept
 tags: [barrier, orchestrator, workflow]
 confidence: high
@@ -14,6 +14,7 @@ sources:
   - raw/articles/words-deeds-dialogue-prediction-2610.36813.md
   - raw/articles/wired-uk-ai-forecast-sponsor-2026-11-04.md
   - raw/articles/delegation-preferences-2611.09730.md
+  - raw/articles/champion-tool-diffusion-2612.02884.md
 ---
 
 # The Engagement Gap
@@ -128,6 +129,12 @@ WIRED reports that UK officials repeatedly cited a £400 billion potential AI be
 Non-use is not always reluctance to learn. In a scenario survey of 289 U.S. adults who had previously used AI, preferences for automation varied across 45 everyday and work situations. People who expected a task to feel less fulfilling when automated tended to prefer less automation; open responses often favored AI doing substantial work **while a person kept a say or the final decision**. These are stated preferences in hypothetical scenarios, not proof of what a particular team will do at work. ^[raw/articles/delegation-preferences-2611.09730.md]
 
 **Try this before asking for adoption:** describe one *public, low-stakes* task and ask a colleague which part they would gladly hand off, which part they want to do together and which decision they want to keep. Offer a manual path. If the proposed workflow takes away the part they value, change the workflow before calling the gap an attitude problem. If the resulting label could affect someone else, use [[The Fairness Dashboard Trap]] to test it and [[The Absent Person Test]] to identify the person who was not asked.
+
+## A Listing Still Needs a Handoff
+
+An LLM-agent simulation inspired by a South Korean public-sector AI champion program found that working tools often stopped at passive listings; direct colleague handoffs were rare. The authors used no real-program data, so this is a question to test locally, not proof about public-sector staff. ^[raw/articles/champion-tool-diffusion-2612.02884.md]
+
+**Try this with an approved, low-risk tool:** name one willing colleague, one public-material task, a test date and a way to report what they kept or rejected. If nobody can try it, do not call a catalog entry adoption. Before sharing inputs, use [[The Absent Person Test]]; before declaring success, use [[04-Barriers-and-Bridges/Trust Calibration|Trust Calibration]] to ask for an independent quality check.
 
 ## Related Pages
 

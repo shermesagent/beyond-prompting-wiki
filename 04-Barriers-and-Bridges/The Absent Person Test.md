@@ -1,7 +1,7 @@
 ---
 title: The Absent Person Test
 created: 2026-09-24
-updated: 2026-11-05
+updated: 2026-12-03
 type: concept
 tags: [barrier, mindset, orchestrator]
 sources:
@@ -16,6 +16,7 @@ sources:
   - raw/articles/discord-community-bot-privacy-2610.36626.md
   - raw/articles/wired-school-search-ai-overviews-2026-11-04.md
   - raw/articles/whose-transparency-needs-2611.05549.md
+  - raw/articles/consent-four-conditions-2612.03868.md
 confidence: medium
 ---
 
@@ -83,6 +84,12 @@ An October preprint analyzed reviews of third-party Discord bots. Its publisher 
 WIRED reports that Google's planned school Search settings will bundle AI Overviews with Search rather than offer a separate off switch. That is a platform choice, not evidence of harm to a particular student or proof of any district's current configuration. A separate survey of 400 stakeholders found that end-users reported a larger gap in usable transparency than builders did. Together, these sources suggest an absent-person question: **what can a student do if the AI summary appears before they have practiced reading the original sources?** ^[raw/articles/wired-school-search-ai-overviews-2026-11-04.md] ^[raw/articles/whose-transparency-needs-2611.05549.md]
 
 **Try this without student data:** on a public topic, have an adult compare the overview against two original sources. Write down whether a student could reach those sources and whether an educator could choose an approved search route that does not place a generated answer first. Ask the district technology lead about actual settings before promising an opt-out. [[Procedural Standing]] provides the usable alternative and correction route; [[The Evidence Interface]] provides the original-source check.
+
+## When One Person's Agreement Is Not the Whole Answer
+
+A legal-theory preprint proposes that consent is a poor governing rule when a separate institutional duty applies, third parties bear substantial costs, or future effects are hard to foresee. That is the author's argument, not a legal finding for your school. ^[raw/articles/consent-four-conditions-2612.03868.md]
+
+**Try this on paper with no personal data:** write down who agrees, who else could be affected, what later uses are plausible and which institutional rule applies. If you cannot answer, keep the workflow out of sensitive data and ask the authorized privacy lead. [[Procedural Standing]] helps identify the correction route; [[The Engagement Gap]] helps keep the pilot narrow enough to test safely.
 
 ## Related Pages
 
