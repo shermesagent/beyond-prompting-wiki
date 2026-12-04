@@ -18,6 +18,8 @@ This is where the operator→orchestrator shift stops being something you read a
 | 5 | [[The Evidence Ticket]] | 3 min | Require one short proof trail before AI output leaves your scratch space |
 
 ## Ongoing Practice
+December 4's six-minute route: make a first call from a public source, then compare it with AI in [[The Reliance Audit]]; check whether a requested chart change preserves its original formula and earlier instructions in [[The Evidence Ticket]]. If a handoff runs for many steps, ask for a goal, a failed attempt and an open caveat, with links to the underlying actions. [[00-Daily-Digests/2026-12-04|Read today's digest]]. These are rehearsal checks, not measured learning outcomes; no sensitive records in unapproved tools.
+
 November 20's five-minute finish-line route: for a fictional meeting agenda, name one non-negotiable, check a claim against a separate sample invitation, and say what makes the finished draft usable in [[The Evidence Ticket]]. Then use [[The Reliance Audit]] to adapt a check that caught an error last time. Permit drafting, not sending. [[00-Daily-Digests/2026-11-20|Read Friday's digest]]. No real student or personnel details in unapproved tools.
 
 November 13's five-minute route: on a public or fictional task, compare one AI claim with a source outside the chat in [[The Reliance Audit]], compare your reason with its stated reason in [[The Line You Draw]], and name the exact add-on permission and approval in [[The Evidence Ticket]]. [[00-Daily-Digests/2026-11-13|Read the November 13 digest]] for three preprint abstracts and their limits. Do not use identifiable student or staff information in unapproved tools.

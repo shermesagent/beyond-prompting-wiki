@@ -1,7 +1,7 @@
 ---
 title: The Reliance Audit
 created: 2026-08-08
-updated: 2026-11-20
+updated: 2026-12-04
 type: practice
 tags: [practice, operator, orchestrator, trust]
 confidence: high
@@ -20,6 +20,7 @@ sources:
   - raw/articles/right-advice-wrong-reasons-2611.15732.md
   - raw/articles/rubricduo-cases-to-criteria-2611.25903.md
   - raw/articles/everydaybench-outcome-checks-2611.25146.md
+  - raw/articles/deciding-before-ai-advice-2612.05758.md
 ---
 
 # The Reliance Audit
@@ -135,6 +136,10 @@ In four experimental advice studies, people distinguished helpful from unhelpful
 At week's end, pick one correction you made to an AI draft. Save the *specific* check that caught it (`claim matched the linked source`, for example). Before using it on a new task, ask: `Does the old check apply here? What new mistake would it miss?` RubricDuo studies how task-specific evaluation checks can be adapted from earlier cases; it does not test this exercise or justify copying a rubric unchanged. [Deng and colleagues, publisher abstract](https://arxiv.org/abs/2611.25903).
 
 Try it on two fictional, public-material drafts: check the first against its source, then adapt the check for the second. Mark any unverified claim **unverified**, even if the draft reads well. EverydayBench separately evaluates explicit constraints, cited live-page claims and final quality, which is a useful reminder that one check cannot stand in for the others. [Huang and colleagues, publisher abstract](https://arxiv.org/abs/2611.25146). Record the adapted check on [[The Evidence Ticket]]; do not upload student work or personnel details to an unapproved tool.
+
+## The Next-Week Check (December 4)
+
+Make a judgment about one **public** claim from its original evidence before reading an AI answer. Write your reason, then compare the two. A week later, try a different public claim *without AI* and record whether you can still explain your decision. Don't equate feeling ownership today with being more accurate later: in a two-session health-claim experiment, the evidence-first group reported more ownership, but showed no supported later accuracy advantage over the answer-first group. The assistant in that study was scripted and always correct; the exercise here is a cautious adaptation, not a proven training method. [Trattner and colleagues, preprint abstract](https://arxiv.org/abs/2612.05758). Put the original source and your judgment on [[The Evidence Ticket]]; keep identifiable student or staff information out of unapproved tools.
 
 ## Related Pages
 

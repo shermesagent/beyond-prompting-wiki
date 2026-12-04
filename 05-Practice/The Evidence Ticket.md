@@ -1,7 +1,7 @@
 ---
 title: The Evidence Ticket
 created: 2026-09-18
-updated: 2026-11-27
+updated: 2026-12-04
 type: practice
 tags: [practice, orchestrator, workflow]
 confidence: high
@@ -32,6 +32,8 @@ sources:
   - raw/articles/nist-generative-ai-profile-600-1.md
   - raw/articles/microsoft-frontier-firm-work-trend-2025.md
   - raw/articles/socratic-pause-scientific-judgement-2611.34222.md
+  - raw/articles/marimo-lens-output-intent-2612.05904.md
+  - raw/articles/tracemetis-goal-tree-2612.05953.md
 ---
 
 # The Evidence Ticket
@@ -186,6 +188,10 @@ If an AI is summarizing a person's views, add `PARTICIPATION CHOICE: direct / re
 Before approving a public-material AI draft, write three lines on the ticket: `MUST INCLUDE: [one non-negotiable] / CHECK AGAINST: [an independent source or test] / READY FOR A READER WHEN: [one quality sign]`. Then inspect the *finished artifact* against all three. EverydayBench tested digital tasks using preset constraints, live-source checks, and quality criteria; it is a preprint benchmark, not proof this ticket improves your workplace outcomes. [Huang and colleagues, publisher abstract](https://arxiv.org/abs/2611.25146).
 
 Add `ALLOWED ACTION: inspect / draft / submit` and `WHO CAN STOP IT:` before an automated next step. A laboratory-agent demonstration used human-defined campaign limits and auditable, authorized state changes; that specific result does not establish that an AI can safely send school messages or change records without approval. [Liu and colleagues, publisher abstract](https://arxiv.org/abs/2611.25043). Try this on a fictional meeting agenda: allow drafting, but require a person to approve sending. Compare [[The Line You Draw]] and [[The Reliance Audit]].
+
+## The Changed-Chart Ticket (December 4)
+
+On a public or fictional chart, ask AI to change one label or calculation. Before accepting the revision, fill three lines: `OUTPUT: [the changed chart or number] / ORIGINAL: [the underlying formula or source] / EARLIER REQUEST: [the instruction this must not undo]`. Check the original yourself, then mark `preserved / changed / not checked`. In experiments on public team notebooks, agents given a way to see both computations and earlier requests more often found the underlying work and less often undid an earlier change; this was a specific notebook tool, not evidence that any chat interface will do the same. [Gyarmati and colleagues, preprint abstract](https://arxiv.org/abs/2612.05904). For a longer handoff, add `FAILED ATTEMPT:` and `OPEN CAVEAT:` instead of treating a neat activity list as a reason to approve. A small user study of a goal-tree viewer measured perceived helpfulness, not correctness or safety. [Zhang and colleagues, preprint abstract](https://arxiv.org/abs/2612.05953). See [[The Reliance Audit]] and [[Build a Tiny Pipeline]]. Do not upload actual student or personnel records to unapproved tools.
 
 ## Related Pages
 

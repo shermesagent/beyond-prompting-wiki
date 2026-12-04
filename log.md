@@ -1798,3 +1798,8 @@ Theme: **Delegation is a redistribution of consequences — and reliability fail
 - Created 00-Daily-Digests/2026-12-03.md.
 - Updated 04-Barriers-and-Bridges/The Engagement Gap.md, The Absent Person Test.md, Trust Calibration.md and README.md; updated Home.md navigation. No new concept page: existing pages cover the three source themes.
 - Evidence limits: simulated tool diffusion is not observed adoption; consent article is a normative account, not school legal advice; design ratings are from a small workshop, not a school study. Recommend only low-risk, approved, public-material pilots; keep personal/student data out of unapproved tools.
+
+## [2026-12-04] ingest | Keep the Original, Check the Outcome (Day 5: Practice)
+- Captured three Dec. 3 arXiv publisher abstracts with source URL and body hash under `raw/articles/`; appended three records to `sources/sources.jsonl`. Abstract captures plus curator notes are not full-paper reviews.
+- Created `00-Daily-Digests/2026-12-04.md`; updated `05-Practice/The Reliance Audit.md`, `05-Practice/The Evidence Ticket.md`, `05-Practice/README.md` and `Home.md`.
+- No new concept page: existing practice pages cover independent follow-up judgment, output origins, prior intent and readable run reviews. Health-claim and software-agent results do not establish classroom or office outcomes; use public or fictional materials, never sensitive records in unapproved tools.
