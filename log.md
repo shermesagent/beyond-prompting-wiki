@@ -1803,3 +1803,8 @@ Theme: **Delegation is a redistribution of consequences — and reliability fail
 - Captured three Dec. 3 arXiv publisher abstracts with source URL and body hash under `raw/articles/`; appended three records to `sources/sources.jsonl`. Abstract captures plus curator notes are not full-paper reviews.
 - Created `00-Daily-Digests/2026-12-04.md`; updated `05-Practice/The Reliance Audit.md`, `05-Practice/The Evidence Ticket.md`, `05-Practice/README.md` and `Home.md`.
 - No new concept page: existing practice pages cover independent follow-up judgment, output origins, prior intent and readable run reviews. Health-claim and software-agent results do not establish classroom or office outcomes; use public or fictional materials, never sensitive records in unapproved tools.
+
+## [2026-12-05] ingest | Context, permission, and dated rules
+- Accepted three Dec. 2 preprints from publisher abstracts: Zhao et al. (computer-use context benchmark), Morgan et al. (scientist interviews), and Thapa (dated benefits-model case study). Curator-written abstract synopses are in `raw/articles/shell-or-screen-context-2612.04217.md`, `raw/articles/scientists-responsible-agents-2612.04648.md`, and `raw/articles/dated-rules-policy-model-2612.04685.md`; metadata appended to `sources/sources.jsonl`.
+- Created `00-Daily-Digests/2026-12-05.md`. Updated `06-Glossary/Delegation.md`, `06-Glossary/Trust Calibration.md`, `06-Glossary/README.md`, and `Home.md`. No new concept needed; the evidence clarifies existing terms.
+- Privacy: exercises use public or fictional material; consequential school policy decisions need district-approved records and a human reviewer.

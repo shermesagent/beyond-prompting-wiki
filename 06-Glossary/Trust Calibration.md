@@ -1,10 +1,10 @@
 ---
 title: Trust Calibration
 created: 2026-07-25
-updated: 2026-11-28
+updated: 2026-12-05
 type: concept
 tags: [glossary, orchestrator, concept]
-sources: [raw/articles/reasoning-and-cognitive-deference-2611.13456.md, raw/articles/scientific-ideas-revision-2610.30568.md, raw/articles/wired-aged-intelligence-society-2026-10-22.md, raw/articles/compass-parasocial-benchmark-2611.25109.md, raw/articles/sciresearch-eval-uncertainty-2611.21541.md, raw/articles/import-ai-482-uncertainty-2026-11-23.md]
+sources: [raw/articles/reasoning-and-cognitive-deference-2611.13456.md, raw/articles/scientific-ideas-revision-2610.30568.md, raw/articles/wired-aged-intelligence-society-2026-10-22.md, raw/articles/compass-parasocial-benchmark-2611.25109.md, raw/articles/sciresearch-eval-uncertainty-2611.21541.md, raw/articles/import-ai-482-uncertainty-2026-11-23.md, raw/articles/dated-rules-policy-model-2612.04685.md]
 confidence: medium
 ---
 # Trust Calibration
@@ -89,6 +89,12 @@ Trust is also about *which role* you give an assistant. The CoMPASS preprint tes
 In a simulated materials-science task, researchers gave agents a simulator that sometimes left out important physics. Several models then reported tight, confident ranges that missed the true answer; the exact rates belong to that benchmark, not to ordinary office work. Jack Clark's *Import AI* newsletter discusses the **same study**, not a second confirming experiment. Together they suggest a useful question: **What might be missing from the information this answer relies on?** ^[raw/articles/sciresearch-eval-uncertainty-2611.21541.md] ^[raw/articles/import-ai-482-uncertainty-2026-11-23.md]
 
 Try it on a public, low-stakes draft: write `answer / assumption / one missing input / independent check`. If you cannot check the deciding input, keep the output as a draft. [[Oversight]] provides the release checkpoint; [[Delegation]] sets what the agent is allowed to do while you check.
+
+### The right answer can have the wrong date
+
+In one open-source benefits model, a formula ignored the historical rule record and gave a wrong answer about an earlier period. The case also found an official-looking table could be faulty. This does not measure how often AI makes policy mistakes; it shows why checking the source **and the effective date** matters when a rule changes over time. ^[raw/articles/dated-rules-policy-model-2612.04685.md]
+
+On a public historical policy question, write `question date / rule in force then / source version / one past case checked`. If any field is missing, do not release a consequential answer. For school decisions, use district-approved records and human policy review. [[Oversight]] sets the checkpoint; [[Delegation]] sets what the assistant may do while you verify.
 
 ## Related Pages
 

@@ -20,6 +20,7 @@ The concepts here are based on real research — papers, case studies, practitio
 ---
 
 ## Start Here (Newcomer Path)
+**December 5 Saturday route:** Use [[Delegation]] to separate context from permission; then try the dated-rule check in [[06-Glossary/Trust Calibration|Trust Calibration]]. [[00-Daily-Digests/2026-12-05|Read today's digest]]. Use public or fictional material unless your tools are approved for sensitive records.
 **December 1 Tuesday route:** Start at [[The Control Contract]] to name what AI may do, what stopping means and where the original lives. Then use [[The Evidence Interface]] to check the proof and [[The Control Surface]] to find the real pause control. [[00-Daily-Digests/2026-12-01|Read today's digest]]. Use only public or fictional material in unapproved tools.
 **November 30 Monday route:** Compare a public question answered alone and with AI in [[The Operator Mindset]], then try the draft-only [[The Plan Approval Gate]] before exploring [[The Orchestrator Mindset]]. [[00-Daily-Digests/2026-11-30|Read today's digest]]. Keep private records out of unapproved tools.
 
@@ -101,7 +102,7 @@ Plain-language definitions of every key term.
 
 ### 00-Daily-Digests
 Daily curated research digests — what we found, what it means, and how to use it.
-→ [[00-Daily-Digests/2026-12-04|Today's Digest]] · [[00-Daily-Digests/2026-12-03|Previous Digest]]
+→ [[00-Daily-Digests/2026-12-05|Today's Digest]] · [[00-Daily-Digests/2026-12-04|Previous Digest]]
 
 ---
 
@@ -121,6 +122,7 @@ _Latest activity first; historical updates remain below._
 
 | Date | What Changed |
 |------|-------------|
+| 2026-12-05 | Day 6 glossary: distinguish context from permission and verify the rule in force on the date in question. Updated [[Delegation]], [[06-Glossary/Trust Calibration|Trust Calibration]] and [[06-Glossary/README|Glossary guide]]. [[00-Daily-Digests/2026-12-05|Read the digest]]. |
 | 2026-12-04 | Day 5 practice: distinguish felt ownership from later independent performance, preserve a chart's original computation and earlier request, and ask what a long agent run failed to do. Updated [[The Reliance Audit]] and [[The Evidence Ticket]]. [[00-Daily-Digests/2026-12-04|Read the digest]]. |
 | 2026-12-03 | Day 4 barriers: tool listings need real handoffs, consent has limits where nonusers are affected, and polished ideas need an independent check. Updated [[The Engagement Gap]], [[The Absent Person Test]] and [[04-Barriers-and-Bridges/Trust Calibration|Trust Calibration]]. [[00-Daily-Digests/2026-12-03|Read the digest]]. |
 | 2026-12-02 | Day 3 real-world lens: NYC Parks deployment, public-benefit form accessibility and developer review research inform [[The School District Shift]] and [[From Prompt to Pipeline]]. [[00-Daily-Digests/2026-12-02|Read the digest]]. |

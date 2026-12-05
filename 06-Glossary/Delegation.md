@@ -1,10 +1,10 @@
 ---
 title: Delegation
 created: 2026-06-21
-updated: 2026-11-21
+updated: 2026-12-05
 type: concept
 tags: [glossary, orchestrator, concept]
-sources: [raw/articles/wired-publishers-staff-ai-permission-2026-10-09.md, raw/articles/ai-induced-social-erosion-2611.25269.md, raw/articles/ai-deactivation-social-interaction-2611.25263.md]
+sources: [raw/articles/wired-publishers-staff-ai-permission-2026-10-09.md, raw/articles/ai-induced-social-erosion-2611.25269.md, raw/articles/ai-deactivation-social-interaction-2611.25263.md, raw/articles/shell-or-screen-context-2612.04217.md, raw/articles/scientists-responsible-agents-2612.04648.md]
 confidence: medium
 ---
 # Delegation
@@ -71,6 +71,12 @@ Delegation can save time without replacing the people who help you think. In an 
 A separate experiment assigned active ChatGPT users either fourteen days without AI or a one-day comparison period. The two-week group reported less loneliness and more in-person interaction during the intervention. That does not show that every workplace should turn off AI, but it is a reason to notice which human conversations a convenient tool may quietly displace. ^[raw/articles/ai-deactivation-social-interaction-2611.25263.md]
 
 **Try this:** with a public or fictional planning task, let AI draft two options; then ask one colleague which option misses something important. Record `AI helped with / a person helped with / decision I kept`. If nobody is available, schedule a later check rather than treating the draft as a team's judgment. [[Human in the Loop]] names the real person; [[Orchestration]] makes the check part of the workflow. Never put identifiable student or personnel details into an unapproved service.
+
+### Context is not permission
+
+An assistant may have access to a screen but still not know what you intended. In a 207-task computer-use benchmark, adding the situation and intended result improved average success for seven tested models. Those results come from test tasks, not a guarantee for your office. A separate interview study with 17 scientists found real disagreement about when agents should be used at all. More context helps an agent understand a task; it does **not** authorize it to send, publish or decide for someone else. ^[raw/articles/shell-or-screen-context-2612.04217.md] ^[raw/articles/scientists-responsible-agents-2612.04648.md]
+
+**Try this with a public or fictional task:** write `SITUATION: what is already open or done / RESULT: what I actually want / PERMISSION: draft only, stop before sending`. Compare that with a one-line request. Keep [[Oversight]] as the release checkpoint and [[Trust Calibration]] as the check on claims, not a promise that the agent understood you.
 
 ## Related Pages
 
