@@ -1,7 +1,7 @@
 ---
 title: The Delegation Agreement
 created: 2026-11-22
-updated: 2026-11-29
+updated: 2026-12-06
 type: concept
 tags: [concept, workflow, orchestrator]
 confidence: medium
@@ -11,6 +11,8 @@ sources:
   - raw/articles/microsoft-frontier-firm-work-trend-2025.md
   - raw/articles/openai-embedded-assessments-2026.md
   - raw/articles/apollo-embedded-evaluations-pilot-2026.md
+  - raw/articles/orgworld-coworker-benchmark-2612.04464.md
+  - raw/articles/cached-tool-read-provenance-2612.04590.md
 ---
 
 # The Delegation Agreement
@@ -26,6 +28,8 @@ An operator can ask for a draft without changing a workflow. An orchestrator has
 NIST's voluntary generative-AI risk profile provides a broader reason to think about risks throughout design and use. The four questions below are a curator exercise, **not a NIST-endorsed checklist**. [NIST AI 600-1](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence). ^[raw/articles/nist-generative-ai-profile-600-1.md]
 
 ## How to Spot It in Your Day
+
+**Sunday cross-section check — a handoff is complete only when every required piece is done.** In ORGWorld, an agent had to finish an entire simulated company workday without a prohibited action; the leading tested model solved 69.6% of those constructed days. This is not a real-office success rate. It is a reason to review the *whole handoff*, not the first attractive draft. Add `ALL REQUIRED OUTPUTS: ___ / FORBIDDEN ACTION: ___ / UNFINISHED STEP OWNER: ___` to your agreement. A separate tool-tracing study shows why the reviewer also needs to know whether evidence came from a fresh read, shared work or an older cached result; a plausible reply alone does not settle that question. [ORGWorld](https://arxiv.org/abs/2612.04464) · [Pan and Wang](https://arxiv.org/abs/2612.04590). ^[raw/articles/orgworld-coworker-benchmark-2612.04464.md] ^[raw/articles/cached-tool-read-provenance-2612.04590.md] See [[The Control Contract]] for actual permissions and [[The Evidence Interface]] for the source check.
 
 A team asks AI to prepare a meeting recap. Everyone agrees it may use the public agenda, one colleague checks the recap against their notes, and the team lead sends the approved version. No one quietly gives the tool access to private personnel or student files.
 

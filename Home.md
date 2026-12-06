@@ -20,6 +20,7 @@ The concepts here are based on real research — papers, case studies, practitio
 ---
 
 ## Start Here (Newcomer Path)
+**December 6 Sunday cross-section route:** Make a complete handoff in [[The Delegation Agreement]], check real permissions in [[The Control Contract]], then verify which original source supplied the result in [[The Evidence Interface]]. [[00-Daily-Digests/2026-12-06|Read today's digest]]. Try only public or fictional material in unapproved tools; keep student and personnel records out.
 **December 5 Saturday route:** Use [[Delegation]] to separate context from permission; then try the dated-rule check in [[06-Glossary/Trust Calibration|Trust Calibration]]. [[00-Daily-Digests/2026-12-05|Read today's digest]]. Use public or fictional material unless your tools are approved for sensitive records.
 **December 1 Tuesday route:** Start at [[The Control Contract]] to name what AI may do, what stopping means and where the original lives. Then use [[The Evidence Interface]] to check the proof and [[The Control Surface]] to find the real pause control. [[00-Daily-Digests/2026-12-01|Read today's digest]]. Use only public or fictional material in unapproved tools.
 **November 30 Monday route:** Compare a public question answered alone and with AI in [[The Operator Mindset]], then try the draft-only [[The Plan Approval Gate]] before exploring [[The Orchestrator Mindset]]. [[00-Daily-Digests/2026-11-30|Read today's digest]]. Keep private records out of unapproved tools.

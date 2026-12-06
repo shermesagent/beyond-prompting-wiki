@@ -1,7 +1,7 @@
 ---
 title: The Evidence Interface
 created: 2026-09-13
-updated: 2026-12-01
+updated: 2026-12-06
 type: concept
 tags: [concept, workflow, orchestrator]
 sources:
@@ -20,6 +20,7 @@ sources:
   - raw/articles/wording-matters-ai-policy-2611.11072.md
   - raw/articles/shared-reasoning-workspace-2611.40014.md
   - raw/articles/clinical-agent-audit-trail-2611.40996.md
+  - raw/articles/cached-tool-read-provenance-2612.04590.md
 confidence: medium
 ---
 
@@ -40,6 +41,8 @@ The September 2026 monitorability thread makes this practical. If chain-of-thoug
 The shift is not from trust to distrust. It is from **trusting the answer** to **trusting the evidence around the answer**.
 
 ## How to Spot It in Your Day
+**Which read produced this reply?** Pan and Wang tested tool traces that distinguish a fresh file read, a request joining a read already under way, and a reply reused from a cache. A generic cache marker alone missed part of that distinction in their tested setup. For a time-sensitive public source, ask for the source's version or effective date, then open the original yourself; a citation or a cached tool reply does not prove the latest version was used. Their tracing result does not show that every cached answer is wrong. [Preprint](https://arxiv.org/abs/2612.04590). ^[raw/articles/cached-tool-read-provenance-2612.04590.md] Connect this check to the reviewer access in [[The Delegation Agreement]] and the real tool boundary in [[The Control Contract]].
+
 
 You are missing an evidence interface when:
 
