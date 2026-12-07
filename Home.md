@@ -20,6 +20,7 @@ The concepts here are based on real research — papers, case studies, practitio
 ---
 
 ## Start Here (Newcomer Path)
+**December 7 Monday route:** Write your own answer first with [[The Operator Mindset]], then use [[The Orchestrator Mindset]] to keep real people, original evidence and a human decision in the handoff. [[00-Daily-Digests/2026-12-07|Read today's three-source digest]]. Use fictional or public examples; never put private records in unapproved tools.
 **December 6 Sunday cross-section route:** Make a complete handoff in [[The Delegation Agreement]], check real permissions in [[The Control Contract]], then verify which original source supplied the result in [[The Evidence Interface]]. [[00-Daily-Digests/2026-12-06|Read today's digest]]. Try only public or fictional material in unapproved tools; keep student and personnel records out.
 **December 5 Saturday route:** Use [[Delegation]] to separate context from permission; then try the dated-rule check in [[06-Glossary/Trust Calibration|Trust Calibration]]. [[00-Daily-Digests/2026-12-05|Read today's digest]]. Use public or fictional material unless your tools are approved for sensitive records.
 **December 1 Tuesday route:** Start at [[The Control Contract]] to name what AI may do, what stopping means and where the original lives. Then use [[The Evidence Interface]] to check the proof and [[The Control Surface]] to find the real pause control. [[00-Daily-Digests/2026-12-01|Read today's digest]]. Use only public or fictional material in unapproved tools.
@@ -120,6 +121,8 @@ Daily curated research digests — what we found, what it means, and how to use 
 ## Recent Updates
 
 _Latest activity first; historical updates remain below._
+
+- **December 7:** [[00-Daily-Digests/2026-12-07|Keep people, proof and judgment in the handoff]] — three preprints sharpen [[The Operator Mindset]] and [[The Orchestrator Mindset]] with an independent check and evidence-linked review.
 
 | Date | What Changed |
 |------|-------------|

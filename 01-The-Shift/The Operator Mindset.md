@@ -205,6 +205,12 @@ A [question-answering study](https://arxiv.org/abs/2611.36154) found that skill 
 
 **Try in five minutes:** With a public, low-stakes question, write your own answer first. Ask AI, open the original source, then mark one thing it improved and one thing you had to verify. Keep the answer as a draft if the source does not support it.
 
+## Check Your Own Judgment After AI Helps (December 2026)
+
+In an [equipment-maintenance experiment with 266 people](https://arxiv.org/abs/2612.07938), a numeric warning reduced agreement with wrong AI recommendations compared with no warning, but people also rejected more correct suggestions and overall accuracy did not differ across warning conditions. After the AI was removed, participants in every group flagged more machines than they had before. This is not a test of a school workflow. The useful lesson is to compare your answer *before and after* the AI, not to assume a warning label did the checking for you. See [[The Orchestrator Mindset]] and [[The Evidence Ticket]].
+
+**Try in five minutes:** With a fictional public-event notice, write one factual answer yourself, read an AI suggestion, then open the original public calendar. Without looking at the AI, answer again and note whether the source—not the AI's confidence—changed your mind. Keep student and personnel information out of unapproved tools.
+
 ## Try This
 
 Pick one task you do with AI at least twice a week. Write down every step you take — every prompt, every edit, every check. Now ask: which of those steps are truly judgment calls, and which are mechanical sequences you could teach someone else? The mechanical ones are your first candidates for delegation. Circle them.

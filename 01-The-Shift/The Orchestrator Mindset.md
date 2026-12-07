@@ -287,6 +287,12 @@ A [coding-agent design study](https://arxiv.org/abs/2611.36197) makes the plan i
 
 **Try in five minutes:** Ask AI to plan a fictional public event notice. Change the event date in the source. Does its plan name the source, catch the changed assumption and leave sending to a person? If not, revise the plan before generating the draft. Keep private records out of unapproved tools.
 
+## Keep People and Proof in the Handoff (December 2026)
+
+Three preprints suggest distinct limits to delegation. In a [smart-home privacy study](https://arxiv.org/abs/2612.06451), synthetic participants sometimes resembled a group's response distribution but did not reliably reproduce individual decisions. In an [exploratory interview-analysis study](https://arxiv.org/abs/2612.07051), researchers valued seeing AI labels alongside the transcript and audio, while asking for clearer uncertainty and data-handling disclosures. An [advice experiment](https://arxiv.org/abs/2612.07938) found that warning wording changed agreement with incorrect recommendations without changing overall accuracy or significantly preventing a later shift in unaided judgment. None tested district outcomes. Together, they support a cautious *design choice*: use invented audiences to rehearse questions, attach original evidence to AI suggestions, and reserve the final decision for an accountable person. See [[The Operator Mindset]] and [[The Evidence Ticket]].
+
+**Try in five minutes:** With fictional, public-data material, make a draft-only card: `AFFECTED PEOPLE / SOURCE PASSAGE / AI SUGGESTION / HUMAN CHECKER / STOP BEFORE SENDING`. If the AI cannot show a relevant passage, stop; if a persona stands in for real feedback, seek real feedback through approved channels instead. Never upload real interviews or private records to an unapproved tool.
+
 ## Try This
 
 Take the mechanical sequences you circled in [[The Operator Mindset]] exercise. Pick the simplest one and write it as a single instruction that starts with a goal, not a step. For example, instead of "First do X, then do Y, then do Z," write: "Produce Z. You have access to X and Y. Figure out the order." Run it. Compare the result to your manual process. Where did the AI make different choices than you would have? Were they wrong, or just different?
