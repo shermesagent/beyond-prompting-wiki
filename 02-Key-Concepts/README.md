@@ -1,4 +1,5 @@
 # 02 — Key Concepts
+**December 8 judgment route:** [[The Judgment Trace]] records the human choice; [[The Evidence Interface]] retrieves the exact approved version; [[The Demonstration Check]] asks whether the person can explain a changed case. [[00-Daily-Digests/2026-12-08|Read the Tuesday digest]].
 **December 1 control route:** [[The Control Contract]] names scope, stop result and restore point; [[The Control Surface]] identifies the real handles; [[The Evidence Interface]] asks who or what actually verified the record. [[00-Daily-Digests/2026-12-01|Read the Tuesday digest]].
 **November 30 plan-review route:** [[The Plan Approval Gate]] turns a proposed AI action into a reviewable draft-only plan; pair it with [[The Delegation Agreement]] to name permissions and [[The Pilot Boundary]] to keep the trial small. [[00-Daily-Digests/2026-11-30|Read the Monday digest]].
 **November 25 real-world route:** [[The Pilot Boundary]] separates a useful trial from a real decision; apply it to [[The School District Shift]] and [[Small Business Automation]]. [[00-Daily-Digests/2026-11-25|Read the digest]].
@@ -36,6 +37,7 @@ You don't need to read them in order. Jump to whichever title grabs you. But if 
 
 **November 10 after-chat route:** [[The Task Scaffold]] checks the finished work → [[The Known-Case Check]] tests a safe changed condition → [[The Evidence Interface]] asks whether the correction reached the final result. [[00-Daily-Digests/2026-11-10|Read the Day 2 digest]].
 
+**[[The Judgment Trace]]** — show where the human choice happened, not just which AI tools were used.
 1. **[[Task Decomposition]]** — the single most important skill. Start here.
 2. **[[Delegation Thinking]]** — the mental shift that makes everything else click.
    **[[The Control Contract]]** — write down the boundary, stop result and restore point before you hand over a task.

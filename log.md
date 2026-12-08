@@ -1818,3 +1818,7 @@ Theme: **Delegation is a redistribution of consequences — and reliability fail
 - Ingested three arXiv abstract-based curator synopses: raw/articles/synthetic-participants-privacy-2612.06451.md; raw/articles/chromascribe-evidence-links-2612.07051.md; raw/articles/ai-disclaimer-reliance-2612.07938.md. Added three records to sources/sources.jsonl.
 - Created 00-Daily-Digests/2026-12-07.md; updated 01-The-Shift/The Operator Mindset.md, 01-The-Shift/The Orchestrator Mindset.md, 01-The-Shift/README.md and Home.md. No new concept page: existing handoff and judgment pages accommodate these findings.
 - Source limits: preprints; synopses draw on abstracts, not full-paper reviews; no district outcome claims.
+## [2026-12-08] ingest | Keep the decision, not just the chat
+- Ingested three December 5 preprints as curator synopses: raw/articles/conversation-recovery-2612.08625.md; raw/articles/student-judgment-governance-2612.09002.md; raw/articles/design-decision-provenance-2612.09120.md. Appended three source records to sources/sources.jsonl.
+- Created 00-Daily-Digests/2026-12-08.md and 02-Key-Concepts/The Judgment Trace.md; deepened 02-Key-Concepts/The Evidence Interface.md and 02-Key-Concepts/The Demonstration Check.md; updated 02-Key-Concepts/README.md and Home.md for navigation.
+- Source limits: small qualitative/formative studies and publication-reporting review; no causal district outcome claim. Exercises require public or fictional material in unapproved tools.

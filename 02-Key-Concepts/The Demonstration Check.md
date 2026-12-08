@@ -1,10 +1,10 @@
 ---
 title: The Demonstration Check
 created: 2026-09-23
-updated: 2026-10-11
+updated: 2026-12-08
 type: concept
 tags: [concept, workflow, orchestrator]
-sources: [raw/articles/showtellarena-demonstrations-2609.25467.md, raw/articles/delegation-boundaries-visual-storytelling-2609.25700.md, raw/articles/systematic-review-course-ai-2609.26057.md, raw/articles/wired-playground-test-2026-10-11.md, raw/articles/mittr-robotics-demo-vs-deployment-2026-10-08.md]
+sources: [raw/articles/showtellarena-demonstrations-2609.25467.md, raw/articles/delegation-boundaries-visual-storytelling-2609.25700.md, raw/articles/systematic-review-course-ai-2609.26057.md, raw/articles/wired-playground-test-2026-10-11.md, raw/articles/mittr-robotics-demo-vs-deployment-2026-10-08.md, raw/articles/student-judgment-governance-2612.09002.md]
 confidence: medium
 ---
 
@@ -49,9 +49,13 @@ The same demo-versus-deployment distinction appears in MIT Technology Review's r
 
 **Five-minute trial:** use a public, harmless example. Let the AI complete it once. Change one important condition (missing input, different audience, or unavailable source), rerun, and compare both outputs against your brief. Keep it draft-only if the exception has no clear destination. See [[The Evidence Interface]] and [[The Translation Layer]].
 
+## Show the human judgment, not only the tool use
+
+In four waves of interviews with university instructors, researchers found that disclosures and process records helped describe acceptable AI use, but later AI-assisted coursework could still leave independent student judgment hard to assess. This is qualitative higher-education evidence, not a K–12 assessment trial. On a public or fictional task, ask the learner or reviewer to explain *why* one option was chosen and how a changed fact would alter it. An AI activity log is not the same as an independent explanation. Keep real classroom assessment aligned with local policy and privacy requirements. [Meng and colleagues](https://arxiv.org/abs/2612.09002). ^[raw/articles/student-judgment-governance-2612.09002.md] See [[The Judgment Trace]] for a small decision record and [[The Evidence Interface]] for the original material behind it.
+
 ## Related Pages
 
-[[The Task Scaffold]] · [[The Review-First Pattern]] · [[The School District Shift]] · [[Small Business Automation]] · [[From Prompt to Pipeline]]
+[[The Task Scaffold]] · [[The Review-First Pattern]] · [[The School District Shift]] · [[Small Business Automation]] · [[From Prompt to Pipeline]] · [[The Judgment Trace]]
 
 ## Tags
 

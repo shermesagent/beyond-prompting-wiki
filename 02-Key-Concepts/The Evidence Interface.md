@@ -1,7 +1,7 @@
 ---
 title: The Evidence Interface
 created: 2026-09-13
-updated: 2026-12-06
+updated: 2026-12-08
 type: concept
 tags: [concept, workflow, orchestrator]
 sources:
@@ -21,6 +21,8 @@ sources:
   - raw/articles/shared-reasoning-workspace-2611.40014.md
   - raw/articles/clinical-agent-audit-trail-2611.40996.md
   - raw/articles/cached-tool-read-provenance-2612.04590.md
+  - raw/articles/conversation-recovery-2612.08625.md
+  - raw/articles/design-decision-provenance-2612.09120.md
 confidence: medium
 ---
 
@@ -111,9 +113,15 @@ A [proposed shared reasoning workspace](https://arxiv.org/abs/2611.40014) puts a
 
 In [tests of one clinical-research agent system](https://arxiv.org/abs/2611.40996), a forged sender could appear in a seemingly authoritative audit record; verifying identity through credentials prevented the tested attempts in the hardened system. That is not a measured risk rate for everyday tools. For your own low-stakes workflow, ask whether a log entry's author comes from an independently checked system or merely an AI-written statement. Where you cannot tell, keep a person at the approval gate. See [[The Control Contract]]. ^[raw/articles/clinical-agent-audit-trail-2611.40996.md]
 
+## Recover the decision, not just the answer
+
+An interview and task-observation study with eight graduate researchers found that asking AI the same question again can produce relevant information without recovering the earlier wording or context. A seven-person formative evaluation found that search with contextual previews helped people identify candidate responses; this is not a deployment outcome study. Save the exact approved passage, date and reason for the choice. When work resumes, compare the reopened version with that saved record instead of assuming a fresh reply is the old decision. [Kwon and colleagues](https://arxiv.org/abs/2612.08625). ^[raw/articles/conversation-recovery-2612.08625.md]
+
+A review of 31 learning-analytics articles found that the reported success measure often was not an intended learning outcome and that deployment authority was frequently unreported. This is about **reporting**, not proof that nobody had authority. Add `SUCCESS MEANS / DECIDED BY / CHANGED AFTER FEEDBACK / CAN STOP` to your evidence note before a pilot. [[The Judgment Trace]] helps capture the human choice behind those fields. [Wróblewska and Kucia](https://arxiv.org/abs/2612.09120). ^[raw/articles/design-decision-provenance-2612.09120.md]
+
 ## Related Pages
 
-[[The Review-First Pattern]] · [[Trust Calibration]] · [[Build a Tiny Pipeline]] · [[The Daily Standup]] · [[The Disclosure Clock]] · [[Communication Primitives]] · [[The Echo Check]] · [[The Confidence Gap]] · [[Run-to-Run Variance]] · [[The Known-Case Check]] · [[The Control Contract]]
+[[The Review-First Pattern]] · [[Trust Calibration]] · [[Build a Tiny Pipeline]] · [[The Daily Standup]] · [[The Disclosure Clock]] · [[Communication Primitives]] · [[The Echo Check]] · [[The Confidence Gap]] · [[Run-to-Run Variance]] · [[The Known-Case Check]] · [[The Control Contract]] · [[The Judgment Trace]]
 
 ## Tags
 
