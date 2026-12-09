@@ -1,13 +1,19 @@
 ---
 title: From Prompt to Pipeline
 created: 2026-06-21
-updated: 2026-12-02
+updated: 2026-12-09
 type: story
 tags: [story, orchestrator, workflow]
-sources: [raw/articles/looks-fine-oversight-2610.27801.md, raw/articles/teacher-cultural-distance-2509.10780-v2.md, raw/articles/engineering-assessment-evidence-2610.36413.md, raw/articles/agentic-path-maps-2611.04183.md, raw/articles/organizational-difficulty-benchmark-2611.03494.md, raw/articles/uneven-ai-use-teams-2611.14154.md, raw/articles/trust-verify-audit-attribute-2611.13042.md, raw/articles/effort-opacity-code-review-2612.00544.md]
+sources: [raw/articles/looks-fine-oversight-2610.27801.md, raw/articles/teacher-cultural-distance-2509.10780-v2.md, raw/articles/engineering-assessment-evidence-2610.36413.md, raw/articles/agentic-path-maps-2611.04183.md, raw/articles/organizational-difficulty-benchmark-2611.03494.md, raw/articles/uneven-ai-use-teams-2611.14154.md, raw/articles/trust-verify-audit-attribute-2611.13042.md, raw/articles/effort-opacity-code-review-2612.00544.md, raw/articles/human-choice-research-diversity-2612.13140.md]
 confidence: medium
 ---
 # From Prompt to Pipeline
+
+## Keep one human choice between draft paths (December 9 research lens)
+
+An experiment on repeated AI-assisted *research analyses* found that changing who chose a method mattered: in some conditions, assigned or outside choices widened the range of methods across runs, while letting an AI choose after deliberation did not close the sameness gap. Results depended on the agent and workflow setup. This does **not** prove that a content team will gain diversity or quality by adding a reviewer. [Alizadeh and colleagues](https://arxiv.org/abs/2612.13140). ^[raw/articles/human-choice-research-diversity-2612.13140.md]
+
+Try a draft-only test using public copy: request **two meaningfully different routes** for an article, such as a source-first explainer and an interview-question outline. Before the AI writes the full draft, a person picks a route, names the original source to check, and records why. Compare the resulting drafts against that choice; do not let the pipeline silently reuse its preferred route every time. See [[The Judgment Trace]] and [[The Review-First Pattern]]. Mara's story below remains fictional; these research results were not observed in her team.
 
 ## Give the next reviewer something to work with (December 2 research lens)
 

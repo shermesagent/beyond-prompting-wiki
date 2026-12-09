@@ -1,13 +1,21 @@
 ---
 title: The School District Shift
 created: 2026-06-21
-updated: 2026-12-02
+updated: 2026-12-09
 type: story
 tags: [story, orchestrator, workflow]
-sources: [raw/articles/valiassist-feedback-validation-2610.27248.md, raw/articles/math-feedback-exam-performance-2610.27881.md, raw/articles/teacher-cultural-distance-2509.10780-v2.md, raw/articles/peers4u-math-2610.37238.md, raw/articles/engineering-assessment-evidence-2610.36413.md, raw/articles/student-agency-journals-2611.04783.md, raw/articles/organizational-difficulty-benchmark-2611.03494.md, raw/articles/perspicacious-instructional-design-2611.13549.md, raw/articles/trust-verify-audit-attribute-2611.13042.md, raw/articles/ai-as-anchor-stakeholder-sequencing-2611.22740.md, raw/articles/ai4osn-researcher-control-2611.22006.md, raw/articles/jamn-bot-policy-assistant-2611.32266.md, raw/articles/simulated-survey-pretest-2611.31532.md, raw/articles/rapid-exploratory-maps-2611.31693.md, raw/articles/nyc-parks-deployment-2612.02312.md, raw/articles/agent-forms-keyboard-access-2612.02028.md]
+sources: [raw/articles/valiassist-feedback-validation-2610.27248.md, raw/articles/math-feedback-exam-performance-2610.27881.md, raw/articles/teacher-cultural-distance-2509.10780-v2.md, raw/articles/peers4u-math-2610.37238.md, raw/articles/engineering-assessment-evidence-2610.36413.md, raw/articles/student-agency-journals-2611.04783.md, raw/articles/organizational-difficulty-benchmark-2611.03494.md, raw/articles/perspicacious-instructional-design-2611.13549.md, raw/articles/trust-verify-audit-attribute-2611.13042.md, raw/articles/ai-as-anchor-stakeholder-sequencing-2611.22740.md, raw/articles/ai4osn-researcher-control-2611.22006.md, raw/articles/jamn-bot-policy-assistant-2611.32266.md, raw/articles/simulated-survey-pretest-2611.31532.md, raw/articles/rapid-exploratory-maps-2611.31693.md, raw/articles/nyc-parks-deployment-2612.02312.md, raw/articles/agent-forms-keyboard-access-2612.02028.md, raw/articles/delegation-accountability-2612.11930.md, raw/articles/team-navigator-2612.12369.md]
 confidence: medium
 ---
 # The School District Shift
+
+## Who can really decide or stop? (December 9 research lens)
+
+A review of 62 sources about AI delegation warns against treating a software “agent” like a human professional with a duty to put you first. The company providing the tool may still control what it can do, while a school employee may be blamed for actions they cannot inspect or stop. This is a research agenda, not legal advice or evidence of a district deployment. [Cheong and colleagues](https://arxiv.org/abs/2612.11930). ^[raw/articles/delegation-accountability-2612.11930.md]
+
+In a **fictional, public-information-only** meeting-note pilot, make two columns: `our reviewer can check, correct, and stop` and `the provider controls`. Before adding any live action, ask the approved technology/privacy team whether staff can actually revoke access and retrieve the original. See [[The Control Contract]] and [[The Pilot Boundary]]. Do not upload student, staff, accommodation or private meeting records to an unapproved tool.
+
+A separate clinical-meeting prototype prepared a brief and grouped options, arguments and missed evidence during simulated meetings with AI participants. It **did not test real clinical teams or student outcomes**. Its useful question for a fictional school planning session is: can AI help the people present consider two options and a missing source *without choosing for them*? Ask real participants whether the recap represents them before sharing it. [Xuan, Sokol and Hettiachchi](https://arxiv.org/abs/2612.12369). See [[The Facilitation Boundary]]. ^[raw/articles/team-navigator-2612.12369.md]
 
 ## A real deployment has a people trail and a task test (December 2 research lens)
 

@@ -20,7 +20,7 @@ The concepts here are based on real research — papers, case studies, practitio
 ---
 
 ## Start Here (Newcomer Path)
-**December 8 Tuesday route:** Start with [[The Judgment Trace]] to record the human choice, use [[The Evidence Interface]] to retrieve the exact approved version, then try [[The Demonstration Check]] on a changed fact. [[00-Daily-Digests/2026-12-08|Read today’s digest]]. Use public or fictional material only in unapproved tools.
+**December 9 Wednesday route:** Read [[The School District Shift]] to distinguish who can stop a workflow from who merely gets blamed; then use [[From Prompt to Pipeline]] to place a real person at one drafting fork. [[00-Daily-Digests/2026-12-09|Read today’s digest]]. Start with public or fictional material; no private records in unapproved tools.
 **December 7 Monday route:** Write your own answer first with [[The Operator Mindset]], then use [[The Orchestrator Mindset]] to keep real people, original evidence and a human decision in the handoff. [[00-Daily-Digests/2026-12-07|Read today's three-source digest]]. Use fictional or public examples; never put private records in unapproved tools.
 **December 6 Sunday cross-section route:** Make a complete handoff in [[The Delegation Agreement]], check real permissions in [[The Control Contract]], then verify which original source supplied the result in [[The Evidence Interface]]. [[00-Daily-Digests/2026-12-06|Read today's digest]]. Try only public or fictional material in unapproved tools; keep student and personnel records out.
 **December 5 Saturday route:** Use [[Delegation]] to separate context from permission; then try the dated-rule check in [[06-Glossary/Trust Calibration|Trust Calibration]]. [[00-Daily-Digests/2026-12-05|Read today's digest]]. Use public or fictional material unless your tools are approved for sensitive records.
@@ -122,6 +122,8 @@ Daily curated research digests — what we found, what it means, and how to use 
 ## Recent Updates
 
 _Latest activity first; historical updates remain below._
+
+- **December 9:** [[00-Daily-Digests/2026-12-09|The handoff is a decision, not a button]] — three preprints sharpen the real-world stories' control, facilitation, and human-choice checkpoints.
 
 - **December 8:** [[00-Daily-Digests/2026-12-08|Keep the decision, not just the chat]] — three preprints add [[The Judgment Trace]] and deepen the evidence and demonstration checks.
 

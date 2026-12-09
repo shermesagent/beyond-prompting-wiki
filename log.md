@@ -1822,3 +1822,9 @@ Theme: **Delegation is a redistribution of consequences — and reliability fail
 - Ingested three December 5 preprints as curator synopses: raw/articles/conversation-recovery-2612.08625.md; raw/articles/student-judgment-governance-2612.09002.md; raw/articles/design-decision-provenance-2612.09120.md. Appended three source records to sources/sources.jsonl.
 - Created 00-Daily-Digests/2026-12-08.md and 02-Key-Concepts/The Judgment Trace.md; deepened 02-Key-Concepts/The Evidence Interface.md and 02-Key-Concepts/The Demonstration Check.md; updated 02-Key-Concepts/README.md and Home.md for navigation.
 - Source limits: small qualitative/formative studies and publication-reporting review; no causal district outcome claim. Exercises require public or fictional material in unapproved tools.
+
+## [2026-12-09] ingest | Decision authority in real-world handoffs
+- Day 3 focus: real-world story lenses. Captured arXiv RSS publisher abstracts for 2612.11930, 2612.12369, and 2612.13140 in `raw/articles/` with body hashes; appended three records to `sources/sources.jsonl`.
+- Created `00-Daily-Digests/2026-12-09.md`; deepened `03-Real-World/The School District Shift.md` and `03-Real-World/From Prompt to Pipeline.md`; updated `03-Real-World/README.md` and `Home.md`.
+- No new concept page: existing [[The Control Contract]], [[The Facilitation Boundary]], and [[The Judgment Trace]] cover these ideas. Sources are preprints read at abstract level; no real district outcomes are claimed.
+- Source discovery: web search returned no useful results; weekday arXiv RSS provided three on-topic preprints. Limitation: all three sources are preprints and the captured material is abstract-level, not full-paper review.

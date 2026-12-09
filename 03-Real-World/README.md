@@ -8,6 +8,8 @@ The stories aren't success porn. Some of them include wrong turns, abandoned app
 
 ## Stories In This Section
 
+**December 9 decision lens:** The clinical meeting facilitator is a simulation, the delegation-accountability paper is a research agenda, and the research-method experiment is not a field test of these fictional stories. Use them to ask who chooses, who can stop, and whether the next draft repeats the AI's default. See [[The School District Shift]], [[From Prompt to Pipeline]], and [[00-Daily-Digests/2026-12-09|December 9 digest]].
+
 **December 2 research lens:** A real public-service collaboration exposes the decision trail behind deployment; a form-access study tests task completion rather than trusting a green scan; a software-review study shows why a short, specific human handoff can matter. These are separate studies, not observed outcomes in the fictional stories below. See [[The School District Shift]], [[From Prompt to Pipeline]], and [[00-Daily-Digests/2026-12-02|today's digest]].
 
 **November 25 pilot lens:** [[The Pilot Boundary]] distinguishes a test from a real decision. A university policy chatbot, prospective survey pretest and two illustrative evidence-mapping cases suggest three different checks: verify the cited policy, ask actual people, and open the original studies. See [[The School District Shift]] and [[Small Business Automation]]; their opening stories and outcomes remain fictional. [[00-Daily-Digests/2026-11-25|Read the digest]].
