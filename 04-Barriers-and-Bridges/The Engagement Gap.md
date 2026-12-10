@@ -1,7 +1,7 @@
 ---
 title: The Engagement Gap
 created: 2026-07-04
-updated: 2026-12-03
+updated: 2026-12-10
 type: concept
 tags: [barrier, orchestrator, workflow]
 confidence: high
@@ -15,6 +15,8 @@ sources:
   - raw/articles/wired-uk-ai-forecast-sponsor-2026-11-04.md
   - raw/articles/delegation-preferences-2611.09730.md
   - raw/articles/champion-tool-diffusion-2612.02884.md
+  - raw/articles/education-implementation-cases-2612.14118.md
+  - raw/articles/online-community-question-stewardship-2612.14424.md
 ---
 
 # The Engagement Gap
@@ -135,6 +137,12 @@ Non-use is not always reluctance to learn. In a scenario survey of 289 U.S. adul
 An LLM-agent simulation inspired by a South Korean public-sector AI champion program found that working tools often stopped at passive listings; direct colleague handoffs were rare. The authors used no real-program data, so this is a question to test locally, not proof about public-sector staff. ^[raw/articles/champion-tool-diffusion-2612.02884.md]
 
 **Try this with an approved, low-risk tool:** name one willing colleague, one public-material task, a test date and a way to report what they kept or rejected. If nobody can try it, do not call a catalog entry adoption. Before sharing inputs, use [[The Absent Person Test]]; before declaring success, use [[04-Barriers-and-Bridges/Trust Calibration|Trust Calibration]] to ask for an independent quality check.
+
+## Let People Shape the Trial (December 10)
+
+A review of **78 vendor-published education AI implementation cases** found impact evaluation, user-centered design and customization among its most frequently reported factors. The cases were selected and described by vendors; the review does **not** prove these factors caused better learning or that a particular district's rollout worked. Use them as questions for a small trial, not as a sales checklist. ^[raw/articles/education-implementation-cases-2612.14118.md]
+
+**Try this before adopting a workflow:** invite a teacher to choose a public, low-stakes task; agree what a useful draft looks like; let them keep, edit or discard it; and record the actual checking burden. Ask who can correct or stop the process. Another study of online communities found volunteer moderators were consulted on AI trials without an option to refuse; that does not describe school pilots, but it is a useful reminder that consultation without a real choice is thin participation. ^[raw/articles/online-community-question-stewardship-2612.14424.md] For an individual question-first rehearsal, see [[Prompt as Safety Blanket]]; for a decision about who is empowered to pause a trial, see [[Procedural Standing]]. Never enter student or personnel information into an unapproved tool.
 
 ## Related Pages
 

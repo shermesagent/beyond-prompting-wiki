@@ -1,13 +1,15 @@
 ---
 title: Prompt as Safety Blanket
 created: 2026-06-27
-updated: 2026-10-22
+updated: 2026-12-10
 type: barrier
 tags: [barrier, operator, mindset]
 confidence: medium
 sources:
   - raw/articles/privacy-under-uncertainty-2610.29756.md
   - raw/articles/auto-purchase-permission-2610.29216.md
+  - raw/articles/socratic-questioning-critical-trust-2612.14610.md
+  - raw/articles/online-community-question-stewardship-2612.14424.md
 ---
 
 # Prompt as Safety Blanket
@@ -24,7 +26,7 @@ This isn't laziness or incompetence. It's self-protection. The prompt interface 
 
 The prompt-as-safety-blanket habit has three hidden costs:
 
-**1. It caps your leverage.** Every separate prompt is a decision you have to make, a context you have to hold in your head, and a moment where you're waiting for the AI instead of doing something else. Delegate once and review the result: 3 minutes of your time. Prompt through step by step: 15 minutes. The difference isn't AI quality — it's *your* attention cost.
+**1. It can cap your leverage.** Every separate prompt is a decision you have to make and a context you have to hold in your head. For a suitable low-stakes task, a clear handoff followed by review may free your attention; measure the actual time saved against the time spent checking instead of assuming a speedup.
 
 **2. It prevents you from learning delegation thinking.** You can't practice defining a goal, setting boundaries, and checking output if you're always in the Q&A loop. The safety blanket keeps you in operator mode not because you're bad at orchestrating, but because you never actually try.
 
@@ -69,6 +71,12 @@ The key insight: **the safety blanket isn't a character flaw — it's a habit.**
 4. Pick the simplest one. Tomorrow, instead of prompting, use the template. Walk away for 2 minutes. Come back and check.
 
 That's it. One template, one delegation, one win. The safety blanket loosens one thread at a time.
+
+## Keep the Questions That Make You Think
+
+Not every question should become an automatic answer. In a study of 40 postgraduate students, an AI tutor that asked questions before giving answers was associated with more self-reported trust and active thinking in reflections, but **not** with a significant change in reliance; students also rated it less easy to use. This is one small higher-education study, not a reason to require the same experience for every learner. ^[raw/articles/socratic-questioning-critical-trust-2612.14610.md]
+
+**Try this with a fictional problem:** before requesting an answer, ask the AI for one clarifying question. Answer it yourself, then compare the eventual draft with your own reasoning. Keep a human discussion route for questions that need local context or accountability: a study of online communities found that some routine questions moved toward AI while remaining questions could draw deeper replies. That is an analogy, not evidence that this pattern already holds at your school or office. ^[raw/articles/online-community-question-stewardship-2612.14424.md] See [[The Engagement Gap]] for how to ask people which parts of a workflow they want to keep.
 
 ## When Staying Close Is the Right Call
 

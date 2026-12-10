@@ -1828,3 +1828,8 @@ Theme: **Delegation is a redistribution of consequences — and reliability fail
 - Created `00-Daily-Digests/2026-12-09.md`; deepened `03-Real-World/The School District Shift.md` and `03-Real-World/From Prompt to Pipeline.md`; updated `03-Real-World/README.md` and `Home.md`.
 - No new concept page: existing [[The Control Contract]], [[The Facilitation Boundary]], and [[The Judgment Trace]] cover these ideas. Sources are preprints read at abstract level; no real district outcomes are claimed.
 - Source discovery: web search returned no useful results; weekday arXiv RSS provided three on-topic preprints. Limitation: all three sources are preprints and the captured material is abstract-level, not full-paper review.
+
+## [2026-12-10] ingest | Keep the Questions, Share the Choice (Day 4: Barriers and Bridges)
+- Captured three December 10 arXiv RSS publisher abstracts with body hashes under `raw/articles/` (2612.14118, 2612.14610, 2612.14424) and appended three unique metadata records to `sources/sources.jsonl`. Abstracts plus labeled curator notes are not full-paper reviews.
+- Created `00-Daily-Digests/2026-12-10.md`; deepened `04-Barriers-and-Bridges/The Engagement Gap.md` and `04-Barriers-and-Bridges/Prompt as Safety Blanket.md`; refreshed `04-Barriers-and-Bridges/README.md` and `Home.md`. Removed an unsupported illustrative time-saving figure.
+- No new concept page: the source findings deepen existing barriers. Vendor-selected education cases, a small postgraduate study and online community observations do not establish district outcomes. Pilot exercises use public or fictional materials, no student/personnel data in unapproved tools.
